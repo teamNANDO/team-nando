@@ -1,0 +1,1330 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow, noarchive"><title>F. Medication Safety Report — Team NANDO</title><link rel="apple-touch-icon" href="icon-180.png"><script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script><script>window.OneSignalDeferred=window.OneSignalDeferred||[];OneSignalDeferred.push(async function(OneSignal){await OneSignal.init({appId:"8b0f99d2-7492-44aa-ae50-c740ce1dbbb1",serviceWorkerPath:"OneSignalSDKWorker.js",serviceWorkerParam:{scope:"/team-nando/"}});});</script><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#04332c"><meta name="apple-mobile-web-app-title" content="Team NANDO"><style>
+:root{--ink:#1d2b25;--mut:#5f6d60;--line:#e3dcc4;--card:#ffffff;--bg:#faf3e3;--deep:#04332c;--deep2:#0a4a3a;--acc:#0d6130;--accsoft:#eef0d0;--amber:#f56a0b;--red:#b3372c;--cream:#fddfa9;--shadow:0 10px 30px rgba(4,51,44,.10);--radius:18px}
+html[data-theme="dark"]{--ink:#eef3ea;--mut:#a9b8a9;--line:#2c4a41;--card:#123128;--bg:#0a201b;--acc:#7fc98f;--accsoft:#274435;--shadow:0 10px 30px rgba(0,0,0,.4)}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.5}
+body.lang-en .es{display:none!important}
+body.lang-es .en{display:none!important}
+a{color:var(--acc)}
+header.top{background:linear-gradient(135deg,var(--deep),var(--deep2));color:#fff}
+.hwrap{max-width:1180px;margin:0 auto;padding:16px 18px 14px}
+.hrow{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.crest{width:48px;height:48px;border-radius:14px;background:var(--cream);display:flex;align-items:center;justify-content:center;flex:none}
+.crest svg{width:31px;height:31px}
+header.top h1{margin:0;font-size:23px;letter-spacing:1.6px}
+header.top .sub{color:var(--cream);font-size:14px;margin-top:1px}
+header.top .byline{color:#bcd6c0;font-size:12.5px;margin-top:2px}
+.hmeta{margin-left:auto;text-align:right;font-size:12.5px;color:#cfe3d2;line-height:1.4}
+.ctl{display:flex;gap:9px;flex-wrap:wrap;margin-top:13px;align-items:center}
+.ctl .gn{display:inline-flex;align-items:center;min-height:48px;background:var(--amber);color:#20302a;font-weight:800;font-size:15px;padding:11px 18px;border-radius:12px;text-decoration:none;letter-spacing:.3px}
+.ctl button{min-height:48px;font-size:15px;font-weight:700;padding:11px 18px;border-radius:12px;cursor:pointer}
+#langbtn{background:var(--acc);border:2px solid var(--acc);color:#fff}
+#themebtn{background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.4);color:#fff}
+#updated{color:#cfe3d2;font-size:13px}
+.shell{max-width:1180px;margin:0 auto;padding:14px 18px 46px;display:grid;grid-template-columns:212px minmax(0,1fr);gap:26px}
+main{min-width:0}
+.rail{align-self:start;position:sticky;top:14px;max-height:calc(100vh - 28px);overflow-y:auto;display:flex;flex-direction:column;gap:3px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail a{position:relative;display:flex;gap:10px;align-items:center;color:var(--ink);text-decoration:none;font-size:15.5px;font-weight:600;padding:11px 13px;border-radius:12px;min-height:52px}
+.rail a svg{width:20px;height:20px;flex:none;color:var(--acc)}
+.rail a .rlab{min-width:0}
+.rail a .rshort{display:none}
+.rail a.act{background:var(--deep);color:#fff}
+.rail a.act svg{color:var(--cream)}
+.rail a .bdg{margin-left:auto}
+@media (max-width:700px){
+ .shell{grid-template-columns:66px minmax(0,1fr);gap:12px;padding:12px 12px 40px}
+ .rail a{flex-direction:column;gap:2px;padding:6px 1px;min-height:52px;font-size:10px;text-align:center;justify-content:center}
+ .rail a svg{width:20px;height:20px}
+ .rail a .rlab{display:none}
+ .rail a .rshort{display:block;line-height:1.1;overflow-wrap:anywhere;min-width:0}
+ .rail a .bdg{position:absolute;top:3px;right:3px;margin:0;min-width:20px;height:20px;font-size:11px;padding:0 5px}
+ .hwrap{padding:10px 12px 9px}
+ .hrow{gap:9px}
+ .crest{width:36px;height:36px;border-radius:11px}
+ .crest svg{width:23px;height:23px}
+ header.top h1{font-size:19px;letter-spacing:1.2px}
+ header.top .sub{font-size:12.5px;margin-top:0}
+ header.top .byline{font-size:11.5px;margin-top:1px}
+ .hmeta{font-size:11.5px}
+ .ctl{gap:7px;margin-top:9px}
+ .ctl .gn{min-height:44px;padding:9px 13px;font-size:14px}
+ .ctl button{min-height:44px;padding:9px 13px;font-size:14px}
+}
+h2{font-size:22px;margin:20px 0 12px;letter-spacing:.2px}
+h3.grp{margin:20px 0 9px;font-size:16px;color:var(--acc);letter-spacing:.4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:15px 17px;margin-bottom:12px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 10px;font-size:13px;letter-spacing:1.1px;text-transform:uppercase;color:var(--acc)}
+.hero{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:18px;margin-bottom:12px;border-top:5px solid var(--acc)}
+.hero .place{font-size:12.5px;font-weight:800;letter-spacing:1.2px;color:var(--acc);text-transform:uppercase;margin-bottom:6px}
+.hero p{margin:0 0 9px;font-size:16.5px}
+.hero p:last-child{margin-bottom:0}
+.hero p:first-of-type{font-size:18.5px;font-weight:650}
+.stats{display:flex;gap:10px;margin-bottom:12px}
+.stats .stat{flex:1;min-width:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 8px;text-align:center;box-shadow:var(--shadow);display:block;text-decoration:none;color:inherit}
+.stats b{display:block;font-size:23px;color:var(--acc)}
+.stats span{font-size:12px;color:var(--mut);font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+.tl{position:relative;padding-left:22px}
+.tl:before{content:"";position:absolute;left:6px;top:9px;bottom:9px;width:2px;background:var(--line)}
+.uphoto,.dphoto{width:100%;border-radius:14px;display:block;margin:4px 0 12px}
+.tl .ev{position:relative;padding:0 0 16px}
+.tl .ev:last-child{padding-bottom:2px}
+.tl .ev:before{content:"";position:absolute;left:-22px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--acc);border:2.5px solid var(--bg)}
+.tl .when{font-size:13px;font-weight:800;color:var(--acc);letter-spacing:.4px;text-transform:uppercase}
+.tl .txt{font-size:16px;margin-top:2px}
+.wrow{display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.wrow:first-of-type{border-top:none;padding-top:0}
+.wrow .txt{flex:1;font-size:16px}
+.day{flex:none;background:var(--deep);color:#fff;font-weight:800;font-size:12.5px;border-radius:999px;padding:5px 12px}
+html[data-theme="dark"] .day{background:var(--accsoft);color:var(--ink)}
+.day.hot{background:var(--red);color:#fff}
+.trow{display:flex;gap:11px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--line)}
+.trow:first-of-type{border-top:none;padding-top:0}
+.ava{width:36px;height:36px;border-radius:50%;background:var(--deep);color:var(--cream);font-weight:800;font-size:12.5px;display:flex;align-items:center;justify-content:center;flex:none}
+html[data-theme="dark"] .ava{background:var(--accsoft);color:var(--ink)}
+.trow .txt{flex:1;font-size:16px}
+.owner{font-size:13.5px;color:var(--mut);margin-top:2px}
+.fchips{display:flex;gap:8px;margin:14px 0 4px;flex-wrap:wrap}
+.fchips button{font-size:14.5px;font-weight:700;padding:9px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--mut);cursor:pointer;min-height:44px}
+.fchips button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+details{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:12px;padding:12px 17px;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:700;font-size:16px;padding:4px 0}
+.dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:11px}
+.datecard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:13px 15px;display:flex;gap:13px;align-items:center;box-shadow:var(--shadow)}
+.datebox{background:var(--accsoft);border-radius:14px;text-align:center;padding:8px 4px;width:66px;flex:none}
+.datebox b{display:block;font-size:19px;color:var(--acc);line-height:1.15}
+.datebox span{font-size:11px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.4px}
+.datecard .lbl{font-size:16px}
+.datecard .note{font-size:13.5px;color:var(--mut);font-weight:700}
+.todaylist{list-style:none;margin:0;padding:0;counter-reset:t}
+.todaylist li{display:flex;gap:12px;padding:11px 0;border-top:1px solid var(--line);font-size:16.5px}
+.todaylist li:first-child{border-top:none;padding-top:0}
+.todaylist li:before{counter-increment:t;content:counter(t);width:30px;height:30px;border-radius:10px;background:var(--accsoft);color:var(--acc);font-weight:800;display:flex;align-items:center;justify-content:center;flex:none;font-size:14.5px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:11px}
+.homelink{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px 17px;text-decoration:none;box-shadow:var(--shadow)}
+.homelink .t{font-size:18px;font-weight:700;color:var(--acc);display:flex;align-items:center;gap:9px}
+.homelink .t svg{width:20px;height:20px}
+.homelink .d{font-size:15px;color:var(--ink);margin-top:3px}
+.alert{border-left:5px solid var(--amber);background:var(--card)}
+button.printbtn{font-size:16px;font-weight:700;padding:12px 20px;border-radius:12px;border:2px solid var(--acc);background:var(--card);color:var(--acc);cursor:pointer;min-height:48px}
+.searchbar{width:100%;font-size:16px;padding:13px 17px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);margin-bottom:12px}
+.chrow{display:flex;align-items:center;gap:12px;padding:12px 4px;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.chrow:first-of-type{border-top:none}
+.chrow .n{min-width:34px;height:34px;padding:0 6px;border-radius:11px;background:var(--accsoft);color:var(--acc);font-weight:800;display:flex;align-items:center;justify-content:center;flex:none;font-size:14px}
+.chrow .go{margin-left:auto;color:var(--mut);font-size:19px}
+.chapter{overflow-wrap:break-word;font-size:16.5px}
+.chapter table{border-collapse:collapse;display:block;overflow-x:auto;max-width:100%}
+.chapter td,.chapter th{border:1px solid var(--line);padding:5px 8px;font-size:15px;text-align:left}
+.chapter h1{font-size:21px}.chapter h2{font-size:19px;border:none}.chapter h3{color:var(--ink)}
+.prevnext{display:flex;justify-content:space-between;gap:10px;margin-top:22px}
+.prevnext a{color:var(--acc);font-weight:600;text-decoration:none;max-width:48%}
+#progress{position:fixed;top:0;left:0;height:3px;background:var(--amber);width:0;z-index:60}
+footer{color:var(--mut);font-size:13.5px;margin-top:30px;text-align:center}
+.setupstrip{display:flex;gap:12px;align-items:center;background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:13px 17px;margin-top:14px;font-size:15.5px}
+.setupstrip a{font-weight:700}
+.bdg{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;padding:0 6px;border-radius:999px;background:#f56a0b;color:#fff;font-size:13px;font-weight:800;line-height:1;margin-left:7px}
+.bdg[hidden]{display:none!important}
+.homelink{position:relative}
+.homelink .bdg{position:absolute;top:12px;right:14px;margin:0}
+.datecard{flex-wrap:wrap}
+.qfull{display:none}
+.actline{font-size:17.5px;font-weight:700;line-height:1.35}
+.itsum{font-size:15.5px;margin-top:3px}
+.ownrow{margin-top:7px}
+.ownerchip{display:inline-flex;align-items:center;background:var(--accsoft);color:var(--acc);font-weight:700;font-size:13.5px;border-radius:999px;padding:5px 12px}
+.progressline{font-size:15.5px;font-weight:700;color:var(--mut);margin:2px 0 14px}
+.streamtag{display:inline-block;background:var(--deep);color:#fff;font-size:12.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;border-radius:999px;padding:5px 12px;margin-bottom:10px}
+html[data-theme="dark"] .streamtag{background:var(--accsoft);color:var(--ink)}
+.famcard{border:2px dashed var(--amber);background:var(--accsoft)}
+.famform input[type=text],.famform textarea{width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:16px;margin:0 0 10px;font-family:inherit}
+.famform textarea{min-height:84px;resize:vertical}
+.famform input[type=file]{margin:2px 0 12px;font-size:14px;color:var(--muted)}
+.postbtn{background:var(--acc);color:#fff;border:none;border-radius:12px;padding:13px 20px;font-size:16px;font-weight:700;min-height:48px;cursor:pointer}
+.famtime{font-size:13.5px;color:var(--muted);margin:2px 0 6px}
+.audchip{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.02em;padding:3px 10px;border-radius:999px;border:1.5px solid var(--acc);color:var(--acc);margin-left:8px;vertical-align:2px}
+.reviewed{font-size:14px;color:var(--muted);margin:0 2px 10px}
+.seeall{display:inline-block;margin-top:12px;font-weight:700;color:var(--acc);text-decoration:none}
+.famstatus{font-size:14.5px;margin-top:10px;color:var(--muted)}
+.fampost{margin-bottom:14px}
+.famtag{display:inline-block;background:var(--amber);color:#20302a;font-size:12.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;border-radius:999px;padding:5px 12px;margin-bottom:10px}
+.sheethead{margin:0 0 10px;font-size:17px;color:var(--ink)}
+.sres{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 15px;margin-bottom:9px;text-decoration:none;color:var(--ink);box-shadow:var(--shadow)}
+.sres .st{font-weight:700;color:var(--acc)}
+.sres .sn{font-size:14.5px;color:var(--mut);margin-top:2px;overflow-wrap:anywhere}
+.sgroup{margin:18px 0 9px;font-size:16px;color:var(--acc);letter-spacing:.4px;font-weight:700}
+.sprompt{font-size:16px;color:var(--mut)}
+
+html{-webkit-text-size-adjust:100%}
+html,body{overflow-x:clip}
+img,svg,video,iframe{max-width:100%}
+.dates{grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr))}
+.grid2{grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))}
+.wrow .txt,.trow .txt,.hmeta,.chrow>div{min-width:0}
+.tl .txt,.trow .txt,.wrow .txt,.hero p,.todaylist li>span,.homelink .d,.datecard .lbl,.chrow>div,.chapter,.chapter a,.dmv{overflow-wrap:anywhere}
+.chapter pre{overflow-x:auto;max-width:100%}
+.setupstrip{flex-wrap:wrap}
+.setupstrip>div{flex:1;min-width:0}
+.prevnext a{min-width:0;overflow-wrap:anywhere}
+.hrow>div{min-width:0}
+[data-href]{cursor:pointer}
+.herolink{display:block;text-decoration:none;color:inherit}
+.herohint{color:var(--acc);font-weight:700;font-size:14.5px;text-align:right;padding:0 4px 10px}
+.dtlink{display:inline-flex;align-items:center;min-height:44px;padding:8px 10px;background:none;border:none;color:var(--acc);font-size:14.5px;font-weight:700;text-decoration:none;margin:9px 0 0 2px}
+.backbtn{display:inline-flex;align-items:center;min-height:48px;padding:10px 18px;background:var(--card);border:1.5px solid var(--line);border-radius:12px;color:var(--acc);font-weight:700;text-decoration:none}
+.dkind{font-size:12.5px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;color:var(--acc)}
+.dtitle{margin:6px 0 10px;font-size:21px}
+.dbody{font-size:17px;margin-bottom:6px;overflow-wrap:anywhere}
+.dmrow{display:flex;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.dmk{flex:none;width:128px;font-weight:700;color:var(--mut);font-size:14.5px}
+.dmv{flex:1;min-width:0}
+/* Fold posture (progressive enhancement, Dec 29, 2026): on a device open flat
+   across two horizontal viewport segments, the shell goes full-bleed and its
+   columns align to the segments: rail in the left segment, content in the
+   right, nothing under the hinge. Browsers without segment support ignore
+   this block entirely and keep the width-based layout. */
+@media (horizontal-viewport-segments: 2){
+ .shell{max-width:none;margin:0;padding-left:0;padding-right:0;grid-template-columns:env(viewport-segment-width 0 0) minmax(0,1fr);column-gap:calc(env(viewport-segment-left 1 0) - env(viewport-segment-width 0 0))}
+ .rail{padding:0 10px 0 14px}
+ main{padding-right:18px}
+ .hwrap{max-width:none}
+}
+/* Installed mode (progressive enhancement, Dec 29, 2026): opened from the
+   home screen, the add-to-home-screen help is already done, so it hides. */
+@media (display-mode: standalone),(display-mode: fullscreen){
+ .setupstrip{display:none}
+ .hssteps{display:none}
+}
+@media print{
+ header.top,.rail,footer,.printbtn,.prevnext,#progress,.fchips,.bdg,.dtlink,.qsum{display:none!important}
+ body{background:#fff;padding:0}
+ .card,details{border:none;box-shadow:none;padding:0}
+ body *{visibility:hidden}
+ #printsheet,#printsheet *{visibility:visible}
+ #printsheet{position:absolute;top:0;left:0;right:0}
+ #printsheet .qfull{display:inline}
+}
+</style></head><body class="lang-en" data-sec="file"><script type="application/json" id="tn-stamps">{"updates": {"list": ["ac6a70dff1", "2db5f54e68", "c3a154d53a", "3339e7be5b", "ae0e8ddfe1", "9687cfc091", "aea843dd57", "c82b72b23a", "413a55d31e", "4dfd743479", "a66f0b4cee", "6781239409", "a0168d79a9", "f774e4d790", "7ee6099cf7", "936bd82776", "ad262364a2", "65b753030f", "959bd09499", "d63cc20998", "b69c95abee", "7b66ef985c", "c4787c7590", "091f05f447"]}, "todo": {"map": {"24": "closed", "25": "closed", "26": "closed", "27": "closed", "28": "closed", "22": "open", "23": "open", "16": "open", "17": "open", "18": "open", "19": "closed", "20": "open", "21": "open", "1": "open", "2": "open", "3": "closed", "4": "open", "5": "closed", "6": "open", "7": "open", "8": "closed", "9": "open", "10": "open", "11": "open", "12": "open", "13": "closed", "14": "open", "15": "open", "29": "closed", "30": "open", "31": "open", "32": "open", "33": "open", "34": "open", "35": "open"}}, "teamq": {"map": {"1": "open", "2": "open", "3": "closed", "4": "open", "5": "closed", "6": "open", "7": "open", "8": "closed", "9": "open", "10": "open", "11": "open", "12": "open", "13": "closed", "14": "open", "15": "open", "29": "closed", "30": "open", "31": "open", "32": "open", "33": "open", "34": "open", "35": "open"}}, "dates": {"list": ["799223dc28", "b11326836f", "ad498e42e4", "46e75f5a4d", "99fe589874", "994f191fdc", "f2d5269a68", "6624116200", "9f83d273c9", "595ccb8b41", "1a82f21041", "46271de755", "b4ddc57be6", "b0b7dc49d5", "415ba9b428", "9ec7840e69", "a91c5bd3cc", "dab1f52880", "e78ee51982", "947486b064", "b56c1d3a33", "3f2e6fb897", "5740d7c1c9"]}, "secondlook": {"list": ["6acaeab2aa", "0c6718fe4e", "e8312bd4fd", "3bf6ccec3d", "7cdae9d6b0", "4d7b10a7cc", "264c6bc77c", "9164d913bc"]}, "today": {"hash": "6a554bd28a"}, "status": {"hash": "4e1d9405e6"}, "file": {"map": {"front": "56764df859", "a": "2bb1cfb062", "b": "764a4d3125", "c": "8879ba19e9", "d": "1d8ef7116c", "e": "28b1ade6b4", "f": "79eb93534d", "g": "9456c60fe3", "h": "4fe8dee378", "i": "2149a30b0f", "j": "c050953a22", "k": "8652b7d025", "l": "8241198c86", "m": "f0b9417b75", "n": "6c0fb2152f", "appendix": "9872d47401", "source-record": "8247312eb2"}}}</script><div id="progress"></div><header class="top"><div class="hwrap"><div class="hrow"><div class="crest"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21c0-6 1-11 6-15-1 6-2 11-6 15Z" fill="#0d6130"/><path d="M12 21c0-5-1-9-5-12 1 5 2 9 5 12Z" fill="#2e7d46"/><path d="M12 21v-8" stroke="#04332c" stroke-width="1.4"/></svg></div><div><h1><a href="index.html" style="color:#fff;text-decoration:none">Team NANDO</a></h1><span class="en"><div class="sub">Reynaldo Aparicio — the family care board. Everything in one place.</div></span><span class="es"><div class="sub">Reynaldo Aparicio — el tablero de cuidado de la familia. Todo en un solo lugar.</div></span><div class="byline"><span class="en">Created by Jonathan Aparicio</span><span class="es">Creado por Jonathan Aparicio</span></div></div><div class="hmeta"><span class="en">Last updated</span><span class="es">Última actualización</span><br>Dec 30, 2026, 3:23 PM ET</div></div><div class="ctl"><a class="gn" href="homescreen.html"><span class="en">GET NOTIFICATIONS</span><span class="es">RECIBIR NOTIFICACIONES</span></a><button id="langbtn" onclick="toggleLang()">English / Español</button><button id="themebtn" type="button"><span class="en">Dark</span><span class="es">Oscuro</span></button></div></div></header><div class="shell"><nav class="rail" aria-label="Sections"><a href="search.html" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><span class="rlab"><span class="en">Search</span><span class="es">Buscar</span></span><span class="rshort" aria-hidden="true"><span class="en">Search</span><span class="es">Buscar</span></span></a><a href="index.html" aria-label="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg><span class="rlab"><span class="en">Home</span><span class="es">Inicio</span></span><span class="rshort" aria-hidden="true"><span class="en">Home</span><span class="es">Inicio</span></span><span class="bdg" data-bdg="home" hidden></span></a><a href="today.html" aria-label="Quick Summary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg><span class="rlab"><span class="en">Quick Summary</span><span class="es">Resumen Rápido</span></span><span class="rshort" aria-hidden="true"><span class="en">Summary</span><span class="es">Resumen</span></span><span class="bdg" data-bdg="today" hidden></span></a><a href="status.html" aria-label="Where Things Stand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l2.5-6 4 12L16 12h5"/></svg><span class="rlab"><span class="en">Where Things Stand</span><span class="es">Estado</span></span><span class="rshort" aria-hidden="true"><span class="en">Status</span><span class="es">Estado</span></span><span class="bdg" data-bdg="status" hidden></span></a><a href="dates.html" aria-label="Key Dates"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="rlab"><span class="en">Key Dates</span><span class="es">Fechas Clave</span></span><span class="rshort" aria-hidden="true"><span class="en">Dates</span><span class="es">Fechas</span></span><span class="bdg" data-bdg="dates" hidden></span></a><a href="updates.html" aria-label="Updates"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.6-6.4"/><path d="M21 3v6h-6"/></svg><span class="rlab"><span class="en">Updates</span><span class="es">Actualizaciones</span></span><span class="rshort" aria-hidden="true"><span class="en">Updates</span><span class="es">Novedades</span></span><span class="bdg" data-bdg="updates" hidden></span></a><a href="todo.html" aria-label="To Do Board"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12.5 5 5L20 6.5"/></svg><span class="rlab"><span class="en">To Do Board</span><span class="es">Tablero de Tareas</span></span><span class="rshort" aria-hidden="true"><span class="en">Tasks</span><span class="es">Tareas</span></span><span class="bdg" data-bdg="todo" hidden></span></a><a href="secondlook.html" aria-label="A Second Look"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><span class="rlab"><span class="en">A Second Look</span><span class="es">Una Segunda Mirada</span></span><span class="rshort" aria-hidden="true"><span class="en">Second Look</span><span class="es">Segunda Mirada</span></span><span class="bdg" data-bdg="secondlook" hidden></span></a><a href="teamq.html" aria-label="We Have Questions"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.3A2.6 2.6 0 1 1 12 12.5V14"/><circle cx="12" cy="17.4" r=".4" fill="currentColor"/></svg><span class="rlab"><span class="en">We Have Questions</span><span class="es">Tenemos Preguntas</span></span><span class="rshort" aria-hidden="true"><span class="en">Questions</span><span class="es">Preguntas</span></span><span class="bdg" data-bdg="teamq" hidden></span></a><a href="file.html" aria-label="The Complete File" class="act"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/></svg><span class="rlab"><span class="en">The Complete File</span><span class="es">El Expediente Completo</span></span><span class="rshort" aria-hidden="true"><span class="en">File</span><span class="es">Expediente</span></span><span class="bdg" data-bdg="file" hidden></span></a></nav><main><p><a href="file.html" style="color:var(--acc);font-weight:600;text-decoration:none"><span class="en">← The Complete File</span><span class="es">← El Expediente Completo</span></a></p><p class="reviewed"><span class="en">Last reviewed: December 29, 2026</span><span class="es">Última revisión: 29 de diciembre de 2026</span></p><div class="card"><div class="chapter en"><h2>F. Medication Safety Report</h2>
+<p><em>The full medication reconciliation and safety report, as built Dec 28, 2026.</em></p>
+<h1>Medication Reconciliation and Safety Report</h1>
+<h2>Reynaldo V. Aparicio — forensic records audit, medication section</h2>
+<p>Built Dec 28, 2026, from three sources read in full:</p>
+<ol>
+<li><code>~/memory/topics/reynaldo-micu-dec2026-chart.md</code> — the Dec 22–28, 2026 MICU evidence record, including the Dec 28, 2026 full portal pull (browser, read-only, 11:45 AM–12:05 PM) and the Dec 26–28 note-by-note pulls.</li>
+<li><code>~/memory/topics/reynaldo-health.md</code> — the current synthesis: hydrocortisone history and endocrine sick-day rules, amiodarone and Eliquis history, Watchman, Dec 21 primary care changes.</li>
+<li>The Reynaldo sections of <code>~/MEMORY.md</code>.</li>
+</ol>
+<p><strong>Scope and lane.</strong> This is records reconciliation and question-building only. Nothing in this report recommends starting, stopping, holding, or changing any medication or dose. Every concern is converted into a precisely worded question for the treating team or the VA pharmacist, tied to a dated document. Where the record does not establish whether a medication was prescribed, filled, or actually taken, the status is stated as UNKNOWN. No dose, date, or interaction claim appears here unless a source document states it; interaction concerns are phrased only as "ask the pharmacist whether…" questions.</p>
+<p><strong>Source caveat carried through the whole report.</strong> The Dec 28 portal pull's own limits section states that several of its note summaries conflict with the notes Jonathan pulled himself from the same chart (Dec 26–28), and that where they conflict, Jonathan's primary reads govern and the pull items are marked UNVERIFIED. Medication items that rest only on the portal pull's consult summaries are flagged as such below.</p>
+<hr />
+<h2>1. Current outpatient medication list, exactly as the portal shows it</h2>
+<p>Source: va.gov medication list as read in the Dec 28, 2026 portal pull (https://www.va.gov/my-health/medications/list, 4 pages). The pull's header states <strong>31 active medications</strong>. The pull transcribed <strong>23 lines, covering 22 unique medications</strong> (fexofenadine appears twice under the same Rx number). The remaining roughly 8 entries behind the "31" count were not transcribed in the pull. <strong>That count gap is unresolved: the list below is complete as transcribed, and is not certified as the full 31.</strong> See Finding F-1.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Medication as listed</th>
+<th>Rx</th>
+<th>Prescribed / listed date</th>
+<th>Prescriber</th>
+<th>Refills</th>
+<th>Purpose or directions as the record gives them</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Hydrocortisone 20 mg tab</td>
+<td>22997234A</td>
+<td>Prescribed Dec 4, 2026; last filled Dec 4, 2026</td>
+<td>Sridhar Archana</td>
+<td>3</td>
+<td>"Take 1 tablet by mouth in the morning and 1/2 tablet in the evening" — for adrenal insufficiency. Matches the home regimen confirmed Dec 17, 2026: 20 mg morning / 10 mg afternoon (<code>reynaldo-health.md</code>).</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Hydrocortisone 100 mg/2 mL inj, Act-O-Vial</td>
+<td>23053568C</td>
+<td>Prescribed Dec 13, 2026; filled Dec 14, 2026</td>
+<td>Akunjee Munaza</td>
+<td>3</td>
+<td>"Inject 100 mg/1 vial into muscle as needed for adrenal crisis, report to emergency room after administering." This is the emergency rescue injection. Prescribed and filled are documented; family training on its use is UNKNOWN (see §6).</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Camphor/Menthol 0.625/16% lotion</td>
+<td>22980015A</td>
+<td>Nov 5, 2026</td>
+<td>Not stated in pull</td>
+<td>5</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Ketoconazole 2% shampoo</td>
+<td>22980016A</td>
+<td>Nov 5, 2026</td>
+<td>Not stated in pull</td>
+<td>3</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tamsulosin 0.4 mg cap</td>
+<td>23081089</td>
+<td>Nov 30, 2026</td>
+<td>Not stated in pull</td>
+<td>3</td>
+<td>Enlarged prostate (problem list). <code>reynaldo-health.md</code>: tamsulosin nightly was restarted at the Dec 21, 2026 primary care visit.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Fluticasone propionate 50 mcg nasal spray</td>
+<td>23046207</td>
+<td>Sep 21, 2026</td>
+<td>Not stated in pull</td>
+<td>3</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Pantoprazole 40 mg tab</td>
+<td>22997238</td>
+<td>Oct 27, 2026</td>
+<td>Not stated in pull</td>
+<td>2</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Alprostadil 20 mcg urethral suppository</td>
+<td>22628416A</td>
+<td>Aug 1, 2026</td>
+<td>Not stated in pull</td>
+<td>5</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Tadalafil 20 mg tab</td>
+<td>22628422A</td>
+<td>Jul 31, 2026</td>
+<td>Not stated in pull</td>
+<td>3</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Fexofenadine 180 mg tab</td>
+<td>12637419</td>
+<td>Oct 9, 2026</td>
+<td>Not stated in pull</td>
+<td>2</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Azelastine 137 mcg nasal spray</td>
+<td>22960304</td>
+<td>Sep 25, 2026</td>
+<td>Not stated in pull</td>
+<td>1</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Polyethylene glycol 3350 powder</td>
+<td>22935069</td>
+<td>Jun 22, 2026</td>
+<td>Not stated in pull</td>
+<td>3</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Cyanocobalamin 1,000 mcg tab</td>
+<td>22933586</td>
+<td>Oct 1, 2026</td>
+<td>Not stated in pull</td>
+<td>2</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Acetaminophen 500 mg tab</td>
+<td>22560886A</td>
+<td>Oct 14, 2026</td>
+<td>Not stated in pull</td>
+<td>2</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Budesonide/Formoterol 160/4.5 mcg inhaler</td>
+<td>22919662</td>
+<td>Sep 3, 2026</td>
+<td>Not stated in pull</td>
+<td>2</td>
+<td>Asthma/COPD inhaler (chart record).</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Tiotropium 1.25 mcg inhaler</td>
+<td>22919667</td>
+<td>Sep 3, 2026</td>
+<td>Not stated in pull</td>
+<td>2</td>
+<td>COPD inhaler (chart record).</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Sertraline 100 mg tab</td>
+<td>22799483</td>
+<td>Aug 21, 2026</td>
+<td>Not stated in pull</td>
+<td>2</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Vibegron 75 mg tab</td>
+<td>22817573</td>
+<td>Sep 30, 2026</td>
+<td>Not stated in pull</td>
+<td>1</td>
+<td>Overactive bladder (problem list). Held during the MICU admission (§3).</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Ipratropium 0.03% nasal spray</td>
+<td>12613672</td>
+<td>Sep 21, 2026</td>
+<td>Not stated in pull</td>
+<td>1</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Ubrogepant 50 mg tab</td>
+<td>22754926</td>
+<td>Apr 2, 2026</td>
+<td>Not stated in pull</td>
+<td>1</td>
+<td>Not stated</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Atorvastatin 80 mg tab</td>
+<td>22902023A</td>
+<td>Date not stated in pull</td>
+<td>Not stated in pull</td>
+<td>3</td>
+<td>Portal status: <strong>"fill in progress, expected Feb 10, 2027."</strong> Held during the MICU admission (§3). The open fill and the inpatient hold are both on the record at the same time; see Finding F-9.</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Dextromethorphan/Guaifenesin 20/400 mg/10 mL liquid</td>
+<td>23174606</td>
+<td>Not stated in pull</td>
+<td>Not stated in pull</td>
+<td>3</td>
+<td>Cough syrup. <code>reynaldo-health.md</code> records saline spray/cough syrup for clear cough from the Dec 21 visit.</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Fexofenadine 180 mg tab — <strong>second listing, same Rx 12637419</strong></td>
+<td>12637419</td>
+<td>Listed again on page 4 of the portal list</td>
+<td>—</td>
+<td>—</td>
+<td>Duplicate listing of item 10 under the identical Rx number. See Finding F-2.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Two medications the family record places in his home regimen do not appear anywhere in the transcribed portal list:</strong></p>
+<ul>
+<li><strong>Eliquis (apixaban)</strong> — <code>reynaldo-health.md</code>: "Eliquis at home" for atrial fibrillation; held inpatient Dec 24–26 (§3). Dose: not stated in any source read — UNKNOWN.</li>
+<li><strong>Amiodarone 200 mg daily</strong> — home medication per the chart record; discontinued inpatient Dec 25, 2026 (§3).</li>
+</ul>
+<p>Whether these two are absent because the portal list itself no longer carries them (stopped/held status), or because the pull's transcription is incomplete (the 31-vs-23 gap), is <strong>UNKNOWN</strong>. See Finding F-1 and Question P-2.</p>
+<p><strong>Also absent from the transcribed list, consistent with the record:</strong> metoprolol — <code>reynaldo-health.md</code> records it was stopped at the Dec 21, 2026 primary care visit, so its absence is expected and is the one absence the record explains.</p>
+<hr />
+<h2>2. Inpatient medication lists, as the consults state them</h2>
+<h3>2a. Dec 27, 2026 pulmonary consult (Vasu Gupta, signed 6:14 PM) — medication list as summarized in the Dec 28 portal pull</h3>
+<p>Flag: this list comes from the portal pull's summary of the consult and is marked subject to the pull's own conflict caveat (§ header). Items:</p>
+<ul>
+<li>Solu-Medrol 60 mg IV</li>
+<li>Piperacillin-tazobactam (Zosyn) <strong>2.25 g IV q6h</strong></li>
+<li>Doxycycline (dose not stated in the summary)</li>
+<li>Dexamethasone (dose not stated at this point in the summary)</li>
+<li>Hydrocortisone 50 mg IV q6h</li>
+<li>Dexamethasone 10 mg IV q6h — <strong>dexamethasone appears twice in the same list, once without a dose and once at 10 mg IV q6h</strong></li>
+<li>Vancomycin 1 g q12h</li>
+<li>Albuterol</li>
+<li>Norepinephrine</li>
+<li>Pantoprazole 40 mg IV q12h</li>
+<li>Heparin 5,000 units SQ</li>
+<li>Ipratropium-albuterol</li>
+<li>Tamsulosin</li>
+<li>Senna</li>
+<li>Lorazepam</li>
+<li>Sodium chloride nasal spray</li>
+</ul>
+<h3>2b. Dec 26, 2026 rheumatology consult — continue / hold / stop lists as summarized in the Dec 28 portal pull</h3>
+<p>Flag: same conflict caveat as 2a.</p>
+<ul>
+<li><strong>Continue:</strong> stress-dose hydrocortisone; gemcitabine; IV dexamethasone; IV hydrocortisone; doxycycline; vancomycin; Zosyn; albuterol; ipratropium; pantoprazole; heparin; tamsulosin; senna; lorazepam; sodium chloride nasal spray; fluticasone.</li>
+<li><strong>Hold:</strong> nivolumab; infliximab; tocilizumab; <strong>methylprednisolone</strong>; prednisone; tacrolimus; abatacept.</li>
+<li><strong>Stop:</strong> budesonide/formoterol; tiotropium; acetaminophen; amlodipine; atorvastatin; <strong>pantoprazole 40 mg PO</strong>; sertraline; ibuprofen; <strong>prednisone 15 mg</strong>.</li>
+</ul>
+<h3>2c. Inpatient medications established by the Dec 23–28 note-by-note pulls (primary reads)</h3>
+<p>These come from Jonathan's own pulls of the progress, pharmacy, and nursing notes, and govern over 2a/2b where they differ:</p>
+<ul>
+<li>Zosyn (piperacillin-tazobactam) <strong>4.5 g IV q6h</strong>, from Dec 23, continued through Dec 26 and per the Dec 27 progress note still continuing.</li>
+<li>Solu-Medrol (methylprednisolone): a dose Dec 23; methylprednisolone 125 mg once, then 60 mg IV q12h; a decrease to 60 mg daily was considered for Dec 27 with a taper per Abell. Dec 27 progress note (primary pull): "Solu-Medrol 60 mg IV q12h continues."</li>
+<li>Hydrocortisone 50 mg IV q6h (portal pull, §1 note in the chart file: "Inpatient stress coverage: hydrocortisone 50 mg IV q6h runs in the Dec 25/26/27 notes").</li>
+<li>Hydrocortisone injections appear in the <strong>Dec 24 med list and not after</strong> (chart file, Dec 23–26 treatment arc).</li>
+<li>Azithromycin, started Dec 25, course Dec 25–27, <strong>done</strong> per the Dec 27 progress note.</li>
+<li>Doxycycline: added early in the admission, <strong>stopped Dec 25</strong> (chart file). Bactrim also stopped Dec 25.</li>
+<li>Heparin drip (unfractionated), started Dec 26, 1:20 PM, 1,000 units/hr, no bolus; enoxaparin 40 mg given that morning before the drip. Rate unchanged at 1,000 units/hr through Dec 28.</li>
+<li>Bumex (bumetanide): 4 mg daily Dec 25; 4 mg twice daily Dec 26; <strong>IV Bumex held Dec 27</strong>, volume to be re-evaluated Dec 28 (Dec 27 progress note).</li>
+<li>Levophed (norepinephrine): started Dec 23, weaned off by 2:00 PM Dec 23, <strong>no restart in any note pulled</strong>.</li>
+<li>Sedation Dec 23: propofol and dexmedetomidine (Precedex), RASS −3, while intubated.</li>
+<li>Precedex (dexmedetomidine) infusion <strong>started overnight Dec 27–28</strong> (Dec 28, 8:47 AM nursing note, Sharon M. Brooks).</li>
+<li>Melatonin 5 mg qhs written in the Dec 27 progress note, with trazodone PRN named as the escalation if melatonin is not helpful; neither administration is confirmed in the notes read (see §3 and Finding F-6).</li>
+<li>Pain: lidocaine patch daily; oxycodone 5 mg q4h PRN; Dilaudid (hydromorphone) 1 mg q4h PRN; Tylenol (acetaminophen) discontinued per the Dec 27 progress note. Dec 27 note records no oxycodone/Dilaudid PRN used in the prior 24 hours.</li>
+<li>Insulin sliding scale (running since admission); potassium and magnesium repletion; pantoprazole; budesonide/formoterol and tiotropium inhalers and albuterol/ipratropium PRN in the Dec 23–26 record; tube feeds (Peptamen) Dec 23–24, then diet.</li>
+<li>Atorvastatin 80 mg and vibegron <strong>held</strong> during the admission.</li>
+</ul>
+<hr />
+<h2>3. Changes timeline — every start, stop, hold, and dose change the record documents</h2>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Change</th>
+<th>Source document</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jun 2026</td>
+<td>Secondary adrenal insufficiency diagnosed by cosyntropin testing; daily hydrocortisone begins. Likely contributors per record: remote prolonged glucocorticoids for giant cell arteritis plus inhaled steroids.</td>
+<td><code>reynaldo-health.md</code>, Basics</td>
+</tr>
+<tr>
+<td>Dec 4, 2026</td>
+<td>Hydrocortisone 20 mg tab prescribed (Rx 22997234A, Sridhar Archana); endocrine sick-day rules issued the same date: fever/illness triple dose 3 days, then double 3 days, then normal; blood pressure drop or dizziness = rescue shot and ER; never stop suddenly; medical alert bracelet given.</td>
+<td>Portal list (Dec 28 pull); <code>reynaldo-health.md</code>, sick-day rules</td>
+</tr>
+<tr>
+<td>Dec 13, 2026</td>
+<td>Hydrocortisone Act-O-Vial 100 mg/2 mL emergency injection prescribed (Rx 23053568C, Akunjee Munaza).</td>
+<td>Portal list (Dec 28 pull)</td>
+</tr>
+<tr>
+<td>Dec 14, 2026</td>
+<td>Act-O-Vial <strong>filled</strong>.</td>
+<td>Portal list (Dec 28 pull)</td>
+</tr>
+<tr>
+<td>Dec 17, 2026</td>
+<td>Home regimen confirmed: hydrocortisone 20 mg morning / 10 mg afternoon.</td>
+<td><code>reynaldo-health.md</code></td>
+</tr>
+<tr>
+<td>Dec 21, 2026</td>
+<td><strong>Metoprolol stopped</strong> (primary care; BP improving on hydrocortisone, fall caution standing). <strong>Tamsulosin nightly restarted.</strong> Saline spray/cough syrup for clear cough.</td>
+<td><code>reynaldo-health.md</code>, Dec 21 primary care</td>
+</tr>
+<tr>
+<td>Dec 23, 2026</td>
+<td>Admission. Sedation propofol + dexmedetomidine. Levophed started and <strong>weaned off by 2:00 PM the same day, no restart in any note pulled</strong>. Zosyn and vancomycin started. Solu-Medrol dose given; methylprednisolone 125 mg once, then 60 mg IV q12h. Arterial line placed (out Dec 24). Tube feeds started.</td>
+<td>Chart file, Dec 23–26 treatment arc; Dec 23 admission note (portal pull) also lists dexamethasone and hydrocortisone in the admission plan</td>
+</tr>
+<tr>
+<td>Dec 24, 2026</td>
+<td>Extubated 10:38 AM. <strong>One-time Lovenox (enoxaparin)</strong> given, with Eliquis planned for Dec 25. Hydrocortisone injections appear in the Dec 24 med list — <strong>and in no later list read</strong>. Tube feeds held, then discontinued for clear liquid diet Dec 25.</td>
+<td>Chart file</td>
+</tr>
+<tr>
+<td>Dec 25, 2026</td>
+<td><strong>Amiodarone 200 mg daily DISCONTINUED</strong> — reason charted: pulmonary toxicity concern in ARDS with worsening ground-glass opacities. <strong>Doxycycline stopped. Bactrim stopped. Azithromycin started</strong> (atypical pneumonia / Legionella coverage). <strong>Bumex 4 mg daily started.</strong> Lovenox given again Dec 25 (in place of the planned Eliquis restart). Home atorvastatin and vibegron documented as held.</td>
+<td>Chart file; <code>reynaldo-health.md</code></td>
+</tr>
+<tr>
+<td>Dec 26, 2026</td>
+<td><strong>Eliquis remains held</strong> (hemoptysis / blood-tinged sputum). Enoxaparin 40 mg in the morning, then <strong>low-intensity unfractionated heparin drip started 1:20 PM: 1,000 units/hr, no bolus</strong>. First anti-Xa drawn ~7:20 PM (result 0.28, §5). Bumex increased to 4 mg twice daily (goal net −1.5 to −2 L; Dec 26 net −2.5 L). Solu-Medrol decrease to 60 mg daily considered for Dec 27, taper per Abell. Pain regimen: Tylenol and Dilaudid giving way to lidocaine patch, oxycodone, Dilaudid (chart file wording). QTc 551 charted; daily EKGs. Rheumatology consult issued its continue/hold/stop lists (§2b).</td>
+<td>Chart file; <code>reynaldo-health.md</code></td>
+</tr>
+<tr>
+<td>Dec 27, 2026</td>
+<td><strong>Azithromycin course completed (Dec 25–27).</strong> <strong>IV Bumex held</strong>, volume re-evaluation Dec 28. Lovenox documented as discontinued; heparin drip continues at 1,000 units/hr. Anti-Xa 0.41 at 05:30, pharmacy note (Wasang, 6:13 AM) calls it therapeutic for the low-intensity protocol, no rate change. <strong>Sleep plan written: melatonin 5 mg qhs; trazodone PRN if not helpful.</strong> Delirium section added to the progress note (visual hallucinations Dec 26, suspected ICU delirium; delirium precautions). Tylenol discontinued. Pain: lidocaine patch + oxycodone 5 mg q4h PRN + Dilaudid 1 mg q4h PRN. Abell addendum: the team <strong>will start PJP treatment</strong> — the drug is not named in the notes read, and Bactrim (the agent stopped Dec 25) is the only PJP-directed drug named anywhere in this record. Pulmonary consult medication list issued (§2a).</td>
+<td>Chart file, Dec 27 progress note, pharmacy note, pulmonary consult</td>
+</tr>
+<tr>
+<td>Overnight Dec 27–28, 2026</td>
+<td><strong>Precedex (dexmedetomidine) infusion started.</strong> Dec 28, 8:47 AM nursing note (Brooks): "Patient agitated requested sleep med. He was started on Precedex. Slept well thru the night on BIPAP. VS were stable." No melatonin or trazodone administration is documented in the notes read before the infusion started.</td>
+<td>Chart file, Dec 28 nursing note</td>
+</tr>
+<tr>
+<td>Dec 28, 2026</td>
+<td>Heparin drip continues 1,000 units/hr; anti-Xa 0.45 (drawn ~5:00–6:50 AM), verification note (Brooks, 7:51 AM): "Therapeutic level, no change in rate"; next anti-Xa due Dec 29. Nutrition note: labs now reflective of AKI; full liquid diet continued over reintubation concern; SLP evaluation ordered.</td>
+<td>Chart file, Dec 28 heparin verification and nutrition notes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Not documented anywhere in the sources read:</strong> an Eliquis dose; an amiodarone start date; a vancomycin level; any administration record (MAR) confirming which PRN medications were actually given on Dec 27–28; whether melatonin was given before Precedex was started.</p>
+<hr />
+<h2>4. Overlaps and conflicts visible on the documents</h2>
+<p>Each finding is a documentation question, not a conclusion. Wording is kept to what the documents show.</p>
+<p><strong>F-1. The portal count and the portal transcription do not match, and two known home medications are missing from the transcription.</strong>
+The Dec 28 pull's medication page header states 31 active medications; 23 lines (22 unique) were transcribed. Eliquis and amiodarone, both documented in the family/health record as home medications, appear in none of the 23 lines. Either the list itself no longer carries them, or the transcription is incomplete. Until resolved, no one should treat the transcribed list as the complete active list.</p>
+<p><strong>F-2. Fexofenadine 180 mg (Rx 12637419) is listed twice.</strong>
+The identical medication and Rx number appear on page 1 and again on page 4 of the portal list. Duplicate listing on the face of the record.</p>
+<p><strong>F-3. Three systemic steroids appear on the same Dec 27 inpatient list.</strong>
+The Dec 27 pulmonary consult list (§2a) carries Solu-Medrol 60 mg IV, dexamethasone (listed twice, once at 10 mg IV q6h), and hydrocortisone 50 mg IV q6h, all at once. The primary note pulls (§2c) separately establish Solu-Medrol 60 mg IV q12h continuing and hydrocortisone 50 mg IV q6h running in the Dec 25–27 notes. Whether all three agents were actually administered concurrently on Dec 27, or the consult list carried forward agents no longer running, is not determinable from the documents read.</p>
+<p><strong>F-4. The Dec 26 rheumatology lists are internally inconsistent on their face.</strong>
+- "Hold: methylprednisolone" — while Solu-Medrol <strong>is</strong> methylprednisolone, and the Dec 27 progress note (primary pull) states Solu-Medrol 60 mg IV q12h <strong>continues</strong>.
+- "Continue: gemcitabine" — gemcitabine was never administered; its Dec 29 start was cancelled Dec 23–25 and it remains unstarted. A "continue" instruction for a drug never given.
+- "Hold: nivolumab, infliximab, tocilizumab, tacrolimus, abatacept" — none of these five appears anywhere else in his record, in either the outpatient list or any inpatient list read. The list reads as template text rather than patient-specific reconciliation.
+- Pantoprazole appears in both "continue" and "stop" (stop specifies the 40 mg PO form; continue does not specify a form; the pulmonary list carries pantoprazole 40 mg IV q12h).
+- Prednisone appears in both "hold" (no dose) and "stop" (15 mg); no prednisone appears in his outpatient list or in any inpatient administration list read.
+- "Stop: amlodipine" and "Stop: ibuprofen" — neither appears in the transcribed outpatient list or any inpatient list read.
+- "Stop: sertraline, atorvastatin, budesonide/formoterol, tiotropium" — atorvastatin was already documented as held; whether the rheumatology "stop" entries record inpatient holds or permanent discontinuations is not stated.</p>
+<p><strong>F-5. Zosyn dose differs between documents.</strong>
+Progress notes (primary pulls): Zosyn 4.5 g IV q6h from Dec 23 through Dec 27. Dec 27 pulmonary consult list (portal pull summary): piperacillin-tazobactam 2.25 g IV q6h. Both cannot be the administered dose for the same period. One document is wrong, or the dose changed without a change note in what was read.</p>
+<p><strong>F-6. The written sleep plan and the overnight action do not match on paper.</strong>
+Dec 27 progress note: melatonin 5 mg qhs, trazodone PRN if not helpful. Dec 28, 8:47 AM nursing note: agitation, sleep medication requested, <strong>Precedex infusion started</strong>, slept well. No note read documents melatonin being given, or trazodone being tried, before the infusion. Whether the oral steps happened and simply were not charted in the notes pulled, or were bypassed, is UNKNOWN from the record.</p>
+<p><strong>F-7. The Dec 27 pulmonary medication list carries items the primary record shows as stopped or finished.</strong>
+- <strong>Norepinephrine</strong> — weaned off Dec 23, 2:00 PM, no restart in any note pulled; listed Dec 27.
+- <strong>Doxycycline</strong> — stopped Dec 25 per the chart record; listed Dec 27 in both the pulmonary list and the rheumatology "continue" list. (The Dec 27 pulmonary consult was signed Dec 27, 4:48 PM.)
+- <strong>Vancomycin 1 g q12h</strong> — vancomycin does not appear in the Dec 24–26 progress-note med lists (chart file); it reappears on the Dec 27 consult lists. No vancomycin level appears in any lab read.
+- <strong>Azithromycin</strong> — the antibiotic the primary record shows actually running Dec 25–27 — appears on <strong>neither</strong> Dec 27 consult list.
+The pattern is consistent with a carried-forward list rather than a reconciled one; which items were actually infusing on Dec 27 is a question for the team, not a finding.</p>
+<p><strong>F-8. Two heparin forms appear on the same Dec 27 list.</strong>
+The pulmonary list carries heparin 5,000 units SQ alongside the documented low-intensity heparin drip at 1,000 units/hr (Dec 26–28 pharmacy and verification notes). Whether the SQ entry is a stale prophylaxis order, a duplicate, or actually administered in addition to the drip is not stated in the documents read.</p>
+<p><strong>F-9. Atorvastatin: an open outpatient fill and an inpatient hold coexist.</strong>
+Portal: atorvastatin 80 mg, "fill in progress, expected Feb 10, 2027." Inpatient record: atorvastatin held from Dec 25; rheumatology lists it under "stop." Whether the February fill is a routine refill that will arrive while the drug is held, and who owns cancelling or pausing it, is not addressed in the record.</p>
+<p><strong>F-10. Hydrocortisone appears in three forms across the record, and the inpatient form changes mid-admission without a stated bridge.</strong>
+Home: 20 mg oral morning / 10 mg oral afternoon (portal item 1; confirmed Dec 17). Emergency: Act-O-Vial 100 mg IM PRN (portal item 2; prescribed Dec 13, filled Dec 14). Inpatient: hydrocortisone <strong>injections appear in the Dec 24 med list and not after</strong>; hydrocortisone 50 mg IV q6h runs in the Dec 25–27 notes alongside Solu-Medrol. Jonathan's Dec 23 question — whether stress-dose hydrocortisone coverage for his steroid dependence was in place — has <strong>no recorded answer</strong> in the chart (<code>reynaldo-health.md</code>, open questions). The documents show steroid coverage running; they do not show anyone documenting that the adrenal-coverage question was asked and answered, or which agent is carrying the adrenal-coverage role while methylprednisolone and hydrocortisone both run.</p>
+<p><strong>F-11. QTc 551 is charted Dec 26 while two QT-relevant facts sit in different notes.</strong>
+QTc 551 with daily EKGs is charted Dec 26 (chart file). Amiodarone was stopped Dec 25 (its effect persists after stopping — stated here only as the reason the question matters, not as a claim). Azithromycin ran Dec 25–27. The notes read do not contain a single document that puts the QTc value, the amiodarone stop, and the azithromycin course in one place. Whether the pharmacist reviewed the combination is not documented in what was read.</p>
+<p><strong>F-12. PJP treatment was announced Dec 27 without a named drug.</strong>
+Abell's Dec 27 addendum: "will start PJP treatment." Bactrim was stopped Dec 25. The pulmonary consult recommends considering PJP <strong>prophylaxis</strong> given the likely long steroid course. Treatment and prophylaxis are different intents, and no drug, dose, or start is named in the notes read for either. Fungitell resulted negative Dec 28 (&lt;31, final); BAL final pathology remains pending.</p>
+<hr />
+<h2>5. Monitoring questions the record raises</h2>
+<p><strong>Anti-Xa and the low-intensity heparin protocol.</strong>
+- Values on the record: <strong>0.28</strong> (Dec 26, collected 7:35 PM, the first check after the 1:20 PM drip start; ordered Mikita), <strong>0.41</strong> (Dec 27, 05:30), <strong>0.45</strong> (Dec 28, drawn ~5:00–6:50 AM). The drip rate never changed: 1,000 units/hr throughout.
+- A target range of <strong>0.2 to 0.5</strong> appears once in the record, in the Dec 26 drip-start documentation (chart file). The Dec 27 pharmacy note (Wasang) and the Dec 28 verification note (Brooks) both say "therapeutic… for the low-intensity protocol" <strong>without restating the numeric range</strong>.
+- The Dec 26 lab pull states plainly: whether 0.28 was inside the protocol's target "is not stated in anything read." No note read documents a response to the 0.28 value (the rate simply continued).
+- Supporting values on the record: aPTT 83.8 (Dec 27) and 101.7 (Dec 28) on the drip; PT 16.7 / INR 1.4 both days; platelets 613 (Dec 27) rising to 636 (Dec 28); hemoglobin 10.1 (Dec 27) to 10.6 (Dec 28). Blood-tinged sputum continued Dec 26, and the chart file flags watching for blood loss and worsening hemoptysis on the drip.
+- Questions are at P-5 and P-6 below.</p>
+<p><strong>QT interval.</strong> QTc 551 charted Dec 26; daily EKGs ordered. No later QTc value appears in the notes read after Dec 26, and the azithromycin course ran through Dec 27. Question at P-7.</p>
+<p><strong>Vancomycin.</strong> Present at admission, absent from Dec 24–26 lists, present again (1 g q12h) on the Dec 27 pulmonary list. No vancomycin level appears in any lab result read across Dec 22–28. Question at P-8.</p>
+<p><strong>Glucose.</strong> Insulin sliding scale runs throughout. Values on the record: fingersticks 178 (Dec 28, 12:54 AM), 133 and 139 (Dec 27), 131 (Dec 27, 4:39 PM); serum glucose 185 (Dec 28), 175 (Dec 27), 228 (Dec 26 evening set). The chart file records as an open item since Dec 24: <strong>the blood sugar range the team treats to has never been stated</strong>. Question at P-9.</p>
+<p><strong>Kidney function against the drug list.</strong> Creatinine path: 1.04 (admission) → 1.13 (Dec 26) → 1.26 (Dec 27) → 1.25 (Dec 28) → 1.48 (Dec 28 evening) → 1.37 (Dec 29); BUN 36 → 40 (Dec 28 evening) → 37 (Dec 29); the Dec 28 nutrition note states the labs are "reflective of AKI." The record read contains no document reconciling the current medication list against the kidney trend. Question at P-10.</p>
+<p><strong>Liver enzymes.</strong> AST/ALT: 609/370 (Dec 25) → 204/263 (Dec 27) → 161/261 (Dec 28), checked daily per the chart. No document read attributes the spike or the downtrend to any medication or excludes any. Question at P-11.</p>
+<hr />
+<h2>6. Prescribed vs filled vs confirmed-taken</h2>
+<table>
+<thead>
+<tr>
+<th>Medication / item</th>
+<th>Prescribed</th>
+<th>Filled / dispensed</th>
+<th>Confirmed taken / administered</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hydrocortisone 20 mg oral (home)</td>
+<td>Yes — Dec 4, 2026, Rx 22997234A</td>
+<td>Yes — last filled Dec 4, 2026</td>
+<td>Yes at home — regimen confirmed Dec 17, 2026 (20 mg AM / 10 mg PM). Inpatient: superseded by IV therapy; see F-10.</td>
+</tr>
+<tr>
+<td>Hydrocortisone Act-O-Vial 100 mg IM (emergency)</td>
+<td>Yes — Dec 13, 2026, Rx 23053568C</td>
+<td>Yes — filled Dec 14, 2026</td>
+<td>Never administered on any record read. <strong>Family training on when and how to use it: UNKNOWN</strong> — the Dec 14 record calls kit/training unconfirmed; the Dec 28 pull confirms the fill only.</td>
+</tr>
+<tr>
+<td>Eliquis (home)</td>
+<td>Per family/health record, yes; <strong>not on the transcribed portal list (F-1)</strong></td>
+<td>UNKNOWN</td>
+<td>Taken at home per record; held inpatient Dec 24–26; dose UNKNOWN</td>
+</tr>
+<tr>
+<td>Amiodarone 200 mg daily (home)</td>
+<td>Per chart record, yes; <strong>not on the transcribed portal list (F-1)</strong></td>
+<td>UNKNOWN</td>
+<td>Taken at home per record; discontinued Dec 25, 2026</td>
+</tr>
+<tr>
+<td>Metoprolol</td>
+<td>Stopped Dec 21, 2026 (documented)</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Atorvastatin 80 mg</td>
+<td>Yes — portal item 21</td>
+<td><strong>Fill in progress, expected Feb 10, 2027</strong></td>
+<td>Held inpatient from Dec 25 (F-9)</td>
+</tr>
+<tr>
+<td>Remaining 19 transcribed outpatient items</td>
+<td>Yes — portal list</td>
+<td>Refill counts shown; last-fill dates not transcribed for most</td>
+<td>UNKNOWN for each — the portal list alone does not confirm taking</td>
+</tr>
+<tr>
+<td>Zosyn 4.5 g q6h (inpatient)</td>
+<td>Yes — Dec 23</td>
+<td>—</td>
+<td>Administered per progress notes Dec 23–27 (but see the 2.25 g conflict, F-5)</td>
+</tr>
+<tr>
+<td>Solu-Medrol 60 mg IV q12h (inpatient)</td>
+<td>Yes — Dec 23</td>
+<td>—</td>
+<td>Administered per progress notes Dec 23–27</td>
+</tr>
+<tr>
+<td>Hydrocortisone 50 mg IV q6h (inpatient)</td>
+<td>Yes — per Dec 25–27 notes</td>
+<td>—</td>
+<td>Administered per those notes; injections in the Dec 24 list only (F-10)</td>
+</tr>
+<tr>
+<td>Heparin drip 1,000 u/hr (inpatient)</td>
+<td>Yes — Dec 26, 1:20 PM</td>
+<td>—</td>
+<td>Running per pharmacy and nursing verification notes Dec 26–28, rate never changed</td>
+</tr>
+<tr>
+<td>Melatonin 5 mg qhs / trazodone PRN</td>
+<td>Written Dec 27</td>
+<td>—</td>
+<td><strong>UNKNOWN — no administration documented in the notes read before Precedex started (F-6)</strong></td>
+</tr>
+<tr>
+<td>Precedex infusion (inpatient)</td>
+<td>Started overnight Dec 27–28 per nursing note</td>
+<td>—</td>
+<td>Administered — nursing note Dec 28, 8:47 AM</td>
+</tr>
+<tr>
+<td>Oxycodone / Dilaudid PRN</td>
+<td>Ordered Dec 27 (and earlier forms Dec 26)</td>
+<td>—</td>
+<td>Dec 27 note: none used in the prior 24 hours. Dec 28 use: UNKNOWN</td>
+</tr>
+<tr>
+<td>Vancomycin (inpatient)</td>
+<td>Yes — Dec 23; again on Dec 27 consult list</td>
+<td>—</td>
+<td>Dec 23 administered per record; Dec 24–26 status and any Dec 27 administration: UNKNOWN (F-7)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>7. Prioritized questions for the VA pharmacist and the treating team</h2>
+<p>Each question is tied to the dated document that raises it. These are questions to ask, not recommendations.</p>
+<h3>For the VA pharmacist</h3>
+<p><strong>P-1. (Dec 28 portal medication list)</strong> "The portal shows 31 active medications, but the list we can read out shows 22 unique medications, with fexofenadine 180 mg, Rx 12637419, printed twice. Can you print the full reconciled active list for us, confirm whether the fexofenadine duplicate is a display error or a duplicate order, and confirm the list is the one the inpatient team is working from?" <em>(F-1, F-2)</em></p>
+<p><strong>P-2. (Family/health record vs Dec 28 portal list)</strong> "Eliquis and amiodarone were his home medications, and neither one appears on the active list we pulled on Dec 28. Are they showing as held, discontinued, or active in the pharmacy record, and on what dates did each status last change?" <em>(F-1)</em></p>
+<p><strong>P-3. (Dec 27 pulmonary consult list; Dec 27 progress note)</strong> "The December 27 pulmonary consult lists Solu-Medrol 60 mg IV, dexamethasone twice (once at 10 mg IV every 6 hours), and hydrocortisone 50 mg IV every 6 hours. The progress notes show Solu-Medrol 60 mg IV every 12 hours and hydrocortisone 50 mg IV every 6 hours running. Which systemic steroids were actually administered on December 27, at what doses, and can the consult list be corrected to match the medication administration record?" <em>(F-3)</em></p>
+<p><strong>P-4. (Dec 26 rheumatology consult)</strong> "The rheumatology note says to hold methylprednisolone while Solu-Medrol, which is methylprednisolone, continued; it says to continue gemcitabine, which he has never received; and it lists holds for nivolumab, infliximab, tocilizumab, tacrolimus, and abatacept, which appear nowhere in his record. Can pharmacy and rheumatology review that note together and issue a corrected, patient-specific version, since this note will travel with his records to Johns Hopkins?" <em>(F-4)</em></p>
+<p><strong>P-5. (Dec 26 heparin start note; Dec 26–28 anti-Xa results)</strong> "The December 26 note states the low-intensity heparin protocol target as anti-Xa 0.2 to 0.5. The December 27 and 28 pharmacy notes say 'therapeutic' without restating the range. Can you confirm the protocol's written target range, and confirm in writing that the first result, 0.28 on December 26 at 7:35 PM, was inside it?" <em>(§5)</em></p>
+<p><strong>P-6. (Dec 26–28 heparin verification notes)</strong> "The drip has run at 1,000 units per hour with no rate change across results of 0.28, 0.41, and 0.45, while his aPTT rose from 83.8 to 101.7 and he has had blood-tinged sputum. Can you walk us through what result would trigger a rate change or a call to the family, and confirm the next anti-Xa, due December 29, is scheduled?" <em>(§5)</em></p>
+<p><strong>P-7. (Dec 26 chart: QTc 551; Dec 25 amiodarone stop; Dec 25–27 azithromycin course)</strong> "His QTc was charted at 551 on December 26, amiodarone was stopped December 25, and azithromycin ran December 25 to 27. Ask the pharmacist whether the full current medication list has been reviewed for QT-prolonging combinations, and what the most recent QTc is, since no value after December 26 appears in the notes we have." <em>(F-11)</em></p>
+<p><strong>P-8. (Dec 23–27 vancomycin entries)</strong> "Vancomycin was started December 23, does not appear in the December 24 to 26 medication lists, and appears again at 1 g every 12 hours on the December 27 pulmonary list. Was it running on December 27, and has a vancomycin level been drawn at any point? No level appears in the labs we have." <em>(F-7)</em></p>
+<p><strong>P-9. (Dec 24–28 glucose values; insulin sliding scale)</strong> "What blood sugar range is the team treating to with the sliding scale? His fingersticks have run 131 to 178 and his serum glucose 175 to 228 across December 26 to 28, and the target range has not been stated in any note we have since December 24." <em>(§5)</em></p>
+<p><strong>P-10. (Dec 28 nutrition note: AKI; creatinine 1.04 → 1.48 → 1.37)</strong> "The December 28 note calls his labs reflective of AKI, and creatinine rose from 1.04 on admission to 1.48 by the evening of December 28, easing to 1.37 on December 29. Ask the pharmacist whether the current medication list has had a renal dose review against the December 29 kidney numbers, and which medications on the list are renally cleared." <em>(§5)</em></p>
+<p><strong>P-11. (Dec 25–28 liver enzymes)</strong> "His AST and ALT were 609 and 370 on December 25 and are down to 161 and 261 today. Ask the pharmacist whether any medication on his current or recent list is documented as a possible contributor, and whether that review is written anywhere in the chart." <em>(§5)</em></p>
+<p><strong>P-12. (Portal item 21: atorvastatin fill in progress)</strong> "Atorvastatin shows a fill in progress, expected February 10, 2027, while the inpatient record has it held since December 25 and rheumatology listed it under stop. Who owns pausing or cancelling that fill, and will the February shipment be stopped if the hold is still in place?" <em>(F-9)</em></p>
+<p><strong>P-13. (Dec 27 pulmonary list: heparin 5,000 units SQ)</strong> "The December 27 list shows heparin 5,000 units subcutaneous alongside the heparin drip at 1,000 units per hour. Is the subcutaneous order still active, was any dose given while the drip was running, and can one of the two entries be closed out on the list?" <em>(F-8)</em></p>
+<h3>For the treating team</h3>
+<p><strong>T-1. (Dec 27 progress note vs Dec 28 nursing note)</strong> "The December 27 note writes the sleep plan as melatonin 5 mg at night, then trazodone if needed. The December 28 nursing note says he was agitated, asked for sleep medication, and was started on Precedex. Were the melatonin and trazodone given first? If they were, can that be charted; if they were not, can the reason be charted, since the written plan and the overnight action do not match on paper?" <em>(F-6)</em></p>
+<p><strong>T-2. (Dec 23 question, still unanswered on paper)</strong> "On December 23 the family asked whether stress-dose coverage for his steroid dependence was in place. Steroids are clearly running, but no note answers the question directly. Which medication is carrying his adrenal coverage right now, hydrocortisone, methylprednisolone, or both, and can that be stated in today's note, including what the coverage plan is on the day he eventually starts chemotherapy?" <em>(F-10; <code>reynaldo-health.md</code> records the same chemo-day question as open with oncology/endocrine.)</em></p>
+<p><strong>T-3. (Dec 24 med list vs Dec 25–27 notes)</strong> "Hydrocortisone injections appear in the December 24 medication list and in no list after that, while hydrocortisone 50 mg IV every 6 hours appears from December 25. Was that a deliberate switch, and is the December 24 entry the oral-to-IV bridge for his home hydrocortisone?" <em>(F-10)</em></p>
+<p><strong>T-4. (Progress notes vs Dec 27 pulmonary consult)</strong> "The progress notes carry Zosyn at 4.5 g every 6 hours from December 23 onward; the December 27 pulmonary consult lists piperacillin-tazobactam 2.25 g every 6 hours. Which dose was administered, and can the incorrect document be corrected before records go to Johns Hopkins?" <em>(F-5)</em></p>
+<p><strong>T-5. (Dec 27 pulmonary list vs Dec 23–26 record)</strong> "The December 27 pulmonary medication list includes norepinephrine, which was weaned off December 23, and doxycycline, which was stopped December 25, and it does not include azithromycin, which ran December 25 to 27. Can the consult list be reconciled against the administration record so the Hopkins packet does not carry medications he is not on?" <em>(F-7)</em></p>
+<p><strong>T-6. (Dec 27 Abell addendum; Dec 25 Bactrim stop; Dec 27 pulmonary consult)</strong> "The December 27 addendum says the team will start PJP treatment, and the pulmonary consult says to consider PJP prophylaxis. Which is intended, treatment or prophylaxis, with which drug, and has it started? Bactrim was stopped on December 25 and no PJP drug is named in the notes since." <em>(F-12)</em></p>
+<p><strong>T-7. (Dec 27 progress note: delirium section; Dec 27 consult lists: lorazepam)</strong> "Delirium precautions were charted on December 27 after the hallucination episodes. Lorazepam appears on both December 27 consult medication lists. Is lorazepam currently ordered or being given, and how does it sit with the delirium precautions in the same day's note? We are asking how the two documents fit together, not asking for a change." <em>(Chart file, Dec 27 note and consult lists)</em></p>
+<p><strong>T-8. (Dec 13–14 Act-O-Vial; endocrine rules Dec 4)</strong> "The emergency hydrocortisone injection was prescribed December 13 and filled December 14. Before discharge, who confirms the vial is at home, that Venus and the family know when and how to use it, and that the December 4 sick-day rules, including the dose change around procedures and discharge, are written into the discharge instructions?" <em>(§6; <code>reynaldo-health.md</code> sick-day rules: "Around procedures/discharges, ask the dose change.")</em></p>
+<p><strong>T-9. (Dec 25 amiodarone discontinuation)</strong> "Amiodarone was stopped December 25 for pulmonary toxicity concern, and the pulmonary consult lists it as 'hold amio.' Is the discontinuation permanent or a hold, who owns the decision if his rhythm becomes an issue again, and is the Watchman part of how the team is thinking about his atrial fibrillation coverage while Eliquis is also held?" <em>(Chart file; <code>reynaldo-health.md</code>: Watchman is his only implant; ablation deferred.)</em></p>
+<p><strong>T-10. (Dec 26–28 anticoagulation sequence)</strong> "Since December 24 he has had a one-time Lovenox, Lovenox again December 25, an enoxaparin dose the morning of December 26, and the heparin drip since. Can the team state, in one note, the current anticoagulation plan and what has to change, for example the blood-tinged sputum resolving, before Eliquis is restarted or the drip is stopped?" <em>(§3)</em></p>
+<hr />
+<h2>8. What this report does not establish</h2>
+<ul>
+<li>It does not establish that any medication was given in error. Every conflict above is a conflict <strong>between documents</strong>, resolvable against the medication administration record, which was not part of the sources read.</li>
+<li>It does not establish the complete active outpatient list (F-1), the Eliquis dose, the amiodarone start date, or any administration of melatonin, trazodone, or vancomycin on Dec 27.</li>
+<li>The Dec 27 pulmonary and Dec 26 rheumatology lists rest on the Dec 28 portal pull's summaries, which the pull itself flags as conflicting with primary reads in places. Findings F-3, F-4, F-7, and F-8 should be re-verified against the consults' full text when the Blue Button record is in hand.</li>
+<li>No interaction between any two medications is asserted anywhere in this report. Interaction review is requested from the VA pharmacist at P-7, P-10, and P-11, where it belongs.</li>
+</ul>
+<p><em>End of medication review. Companion sections of the investigation live in the same <code>investigation/</code> folder.</em></p>
+<hr /></div><div class="chapter es"><h2>F. Informe de seguridad de los medicamentos</h2>
+<p><em>La reconciliación completa de medicamentos y el informe de seguridad, tal como fueron construidos el 28 de diciembre de 2026.</em></p>
+<h1>Informe de reconciliación y seguridad de los medicamentos</h1>
+<h2>Reynaldo V. Aparicio — auditoría forense de registros, sección de medicamentos</h2>
+<p>Construido el 28 de diciembre de 2026, a partir de tres fuentes leídas en su totalidad:</p>
+<ol>
+<li><code>~/memory/topics/reynaldo-micu-dec2026-chart.md</code> — el registro de evidencia de la MICU del 22 al 28 de diciembre de 2026, incluida la extracción completa del portal del 28 de diciembre de 2026 (navegador, solo lectura, 11:45 AM–12:05 PM) y las extracciones nota por nota del 26 al 28 de diciembre.</li>
+<li><code>~/memory/topics/reynaldo-health.md</code> — la síntesis actual: historial de hydrocortisone y reglas endocrinas para días de enfermedad, historial de amiodarone y Eliquis, Watchman, cambios de atención primaria del 21 de diciembre.</li>
+<li>Las secciones sobre Reynaldo de <code>~/MEMORY.md</code>.</li>
+</ol>
+<p><strong>Alcance y carril.</strong> Esto es solo reconciliación de registros y construcción de preguntas. Nada en este informe recomienda iniciar, suspender, pausar o cambiar ningún medicamento ni ninguna dosis. Cada preocupación se convierte en una pregunta formulada con precisión para el equipo tratante o el farmacéutico del VA, vinculada a un documento con fecha. Cuando el registro no establece si un medicamento fue recetado, despachado o realmente tomado, el estado se indica como UNKNOWN. Ninguna afirmación sobre dosis, fechas o interacciones aparece aquí a menos que un documento fuente la indique; las preocupaciones sobre interacciones se formulan solo como preguntas del tipo «preguntar al farmacéutico si…».</p>
+<p><strong>Advertencia sobre las fuentes que atraviesa todo el informe.</strong> La propia sección de límites de la extracción del portal del 28 de diciembre indica que varios de sus resúmenes de notas entran en conflicto con las notas que el propio Jonathan extrajo del mismo expediente (26–28 de diciembre), y que cuando entran en conflicto, rigen las lecturas primarias de Jonathan y los puntos de la extracción se marcan como UNVERIFIED. Los puntos sobre medicamentos que descansan solo en los resúmenes de consultas de la extracción del portal están señalados como tales más abajo.</p>
+<hr />
+<h2>1. Lista actual de medicamentos ambulatorios, exactamente como la muestra el portal</h2>
+<p>Fuente: lista de medicamentos de va.gov tal como fue leída en la extracción del portal del 28 de diciembre de 2026 (https://www.va.gov/my-health/medications/list, 4 páginas). El encabezado de la extracción indica <strong>31 medicamentos activos</strong>. La extracción transcribió <strong>23 líneas, que cubren 22 medicamentos únicos</strong> (fexofenadine aparece dos veces con el mismo número de Rx). Las restantes aproximadamente 8 entradas detrás del conteo de «31» no fueron transcritas en la extracción. <strong>Esa brecha en el conteo no está resuelta: la lista siguiente está completa tal como fue transcrita, y no está certificada como la lista completa de los 31.</strong> Véase el Hallazgo F-1.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Medicamento tal como aparece</th>
+<th>Rx</th>
+<th>Fecha de receta / inclusión</th>
+<th>Médico que recetó</th>
+<th>Reposiciones</th>
+<th>Propósito o instrucciones según el registro</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Hydrocortisone 20 mg tab</td>
+<td>22997234A</td>
+<td>Recetado el 4 de diciembre de 2026; último despacho el 4 de diciembre de 2026</td>
+<td>Sridhar Archana</td>
+<td>3</td>
+<td>«Take 1 tablet by mouth in the morning and 1/2 tablet in the evening» — para la insuficiencia suprarrenal. Coincide con el régimen en casa confirmado el 17 de diciembre de 2026: 20 mg por la mañana / 10 mg por la tarde (<code>reynaldo-health.md</code>).</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Hydrocortisone 100 mg/2 mL inj, Act-O-Vial</td>
+<td>23053568C</td>
+<td>Recetado el 13 de diciembre de 2026; despachado el 14 de diciembre de 2026</td>
+<td>Akunjee Munaza</td>
+<td>3</td>
+<td>«Inject 100 mg/1 vial into muscle as needed for adrenal crisis, report to emergency room after administering». Esta es la inyección de rescate de emergencia. La receta y el despacho están documentados; la capacitación de la familia sobre su uso es UNKNOWN (véase §6).</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Camphor/Menthol 0.625/16% lotion</td>
+<td>22980015A</td>
+<td>5 de noviembre de 2026</td>
+<td>No indicado en la extracción</td>
+<td>5</td>
+<td>No indicado</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Ketoconazole 2% shampoo</td>
+<td>22980016A</td>
+<td>5 de noviembre de 2026</td>
+<td>No indicado en la extracción</td>
+<td>3</td>
+<td>No indicado</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Tamsulosin 0.4 mg cap</td>
+<td>23081089</td>
+<td>30 de noviembre de 2026</td>
+<td>No indicado en la extracción</td>
+<td>3</td>
+<td>Próstata agrandada (lista de problemas). <code>reynaldo-health.md</code>: tamsulosin por la noche fue reiniciado en la visita de atención primaria del 21 de diciembre de 2026.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Fluticasone propionate 50 mcg nasal spray</td>
+<td>23046207</td>
+<td>21 de septiembre de 2026</td>
+<td>No indicado en la extracción</td>
+<td>3</td>
+<td>No indicado</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Pantoprazole 40 mg tab</td>
+<td>22997238</td>
+<td>27 de octubre de 2026</td>
+<td>No indicado en la extracción</td>
+<td>2</td>
+<td>No indicado</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Alprostadil 20 mcg urethral suppository</td>
+<td>22628416A</td>
+<td>1 de agosto de 2026</td>
+<td>No indicado en la extracción</td>
+<td>5</td>
+<td>No indicado</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Tadalafil 20 mg tab</td>
+<td>22628422A</td>
+<td>31 de julio de 2026</td>
+<td>No indicado en la extracción</td>
+<td>3</td>
+<td>No indicado</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Fexofenadine 180 mg tab</td>
+<td>12637419</td>
+<td>9 de octubre de 2026</td>
+<td>No indicado en la extracción</td>
+<td>2</td>
+<td>No indicado</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Azelastine 137 mcg nasal spray</td>
+<td>22960304</td>
+<td>25 de septiembre de 2026</td>
+<td>No indicado en la extracción</td>
+<td>1</td>
+<td>No indicado</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Polyethylene glycol 3350 powder</td>
+<td>22935069</td>
+<td>22 de junio de 2026</td>
+<td>No indicado en la extracción</td>
+<td>3</td>
+<td>No indicado</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Cyanocobalamin 1,000 mcg tab</td>
+<td>22933586</td>
+<td>1 de octubre de 2026</td>
+<td>No indicado en la extracción</td>
+<td>2</td>
+<td>No indicado</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Acetaminophen 500 mg tab</td>
+<td>22560886A</td>
+<td>14 de octubre de 2026</td>
+<td>No indicado en la extracción</td>
+<td>2</td>
+<td>No indicado</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Budesonide/Formoterol 160/4.5 mcg inhaler</td>
+<td>22919662</td>
+<td>3 de septiembre de 2026</td>
+<td>No indicado en la extracción</td>
+<td>2</td>
+<td>Inhalador para asthma/COPD (registro del expediente).</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Tiotropium 1.25 mcg inhaler</td>
+<td>22919667</td>
+<td>3 de septiembre de 2026</td>
+<td>No indicado en la extracción</td>
+<td>2</td>
+<td>Inhalador para COPD (registro del expediente).</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Sertraline 100 mg tab</td>
+<td>22799483</td>
+<td>21 de agosto de 2026</td>
+<td>No indicado en la extracción</td>
+<td>2</td>
+<td>No indicado</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Vibegron 75 mg tab</td>
+<td>22817573</td>
+<td>30 de septiembre de 2026</td>
+<td>No indicado en la extracción</td>
+<td>1</td>
+<td>Vejiga hiperactiva (lista de problemas). En pausa durante el ingreso en la MICU (§3).</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Ipratropium 0.03% nasal spray</td>
+<td>12613672</td>
+<td>21 de septiembre de 2026</td>
+<td>No indicado en la extracción</td>
+<td>1</td>
+<td>No indicado</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Ubrogepant 50 mg tab</td>
+<td>22754926</td>
+<td>2 de abril de 2026</td>
+<td>No indicado en la extracción</td>
+<td>1</td>
+<td>No indicado</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Atorvastatin 80 mg tab</td>
+<td>22902023A</td>
+<td>Fecha no indicada en la extracción</td>
+<td>No indicado en la extracción</td>
+<td>3</td>
+<td>Estado en el portal: <strong>«fill in progress, expected Feb 10, 2027».</strong> En pausa durante el ingreso en la MICU (§3). El despacho abierto y la pausa durante la hospitalización constan en el registro al mismo tiempo; véase el Hallazgo F-9.</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Dextromethorphan/Guaifenesin 20/400 mg/10 mL liquid</td>
+<td>23174606</td>
+<td>No indicado en la extracción</td>
+<td>No indicado en la extracción</td>
+<td>3</td>
+<td>Jarabe para la tos. <code>reynaldo-health.md</code> registra aerosol de solución salina/jarabe para la tos para la tos clara de la visita del 21 de diciembre.</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Fexofenadine 180 mg tab — <strong>segunda aparición, mismo Rx 12637419</strong></td>
+<td>12637419</td>
+<td>Aparece de nuevo en la página 4 de la lista del portal</td>
+<td>—</td>
+<td>—</td>
+<td>Aparición duplicada del punto 10 con el idéntico número de Rx. Véase el Hallazgo F-2.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Dos medicamentos que el registro familiar ubica en su régimen en casa no aparecen en ninguna parte de la lista del portal transcrita:</strong></p>
+<ul>
+<li><strong>Eliquis (apixaban)</strong> — <code>reynaldo-health.md</code>: «Eliquis at home» para la fibrilación auricular; en pausa durante la hospitalización del 24 al 26 de diciembre (§3). Dosis: no indicada en ninguna fuente leída — UNKNOWN.</li>
+<li><strong>Amiodarone 200 mg daily</strong> — medicamento en casa según el registro del expediente; suspendido durante la hospitalización el 25 de diciembre de 2026 (§3).</li>
+</ul>
+<p>Si estos dos están ausentes porque la propia lista del portal ya no los incluye (estado de suspendido/en pausa), o porque la transcripción de la extracción está incompleta (la brecha de 31 frente a 23), es <strong>UNKNOWN</strong>. Véanse el Hallazgo F-1 y la Pregunta P-2.</p>
+<p><strong>También ausente de la lista transcrita, en consonancia con el registro:</strong> metoprolol — <code>reynaldo-health.md</code> registra que fue suspendido en la visita de atención primaria del 21 de diciembre de 2026, por lo que su ausencia es esperada y es la única ausencia que el registro explica.</p>
+<hr />
+<h2>2. Listas de medicamentos durante la hospitalización, tal como las indican las consultas</h2>
+<h3>2a. Consulta de neumología del 27 de diciembre de 2026 (Vasu Gupta, firmada a las 6:14 PM) — lista de medicamentos según el resumen de la extracción del portal del 28 de diciembre</h3>
+<p>Advertencia: esta lista procede del resumen que la extracción del portal hace de la consulta y está sujeta a la advertencia de conflicto de la propia extracción (encabezado de §). Puntos:</p>
+<ul>
+<li>Solu-Medrol 60 mg IV</li>
+<li>Piperacillin-tazobactam (Zosyn) <strong>2.25 g IV q6h</strong></li>
+<li>Doxycycline (dosis no indicada en el resumen)</li>
+<li>Dexamethasone (dosis no indicada en este punto del resumen)</li>
+<li>Hydrocortisone 50 mg IV q6h</li>
+<li>Dexamethasone 10 mg IV q6h — <strong>dexamethasone aparece dos veces en la misma lista, una sin dosis y otra a 10 mg IV q6h</strong></li>
+<li>Vancomycin 1 g q12h</li>
+<li>Albuterol</li>
+<li>Norepinephrine</li>
+<li>Pantoprazole 40 mg IV q12h</li>
+<li>Heparin 5,000 units SQ</li>
+<li>Ipratropium-albuterol</li>
+<li>Tamsulosin</li>
+<li>Senna</li>
+<li>Lorazepam</li>
+<li>Sodium chloride nasal spray</li>
+</ul>
+<h3>2b. Consulta de reumatología del 26 de diciembre de 2026 — listas de continuar / pausar / suspender según el resumen de la extracción del portal del 28 de diciembre</h3>
+<p>Advertencia: la misma advertencia de conflicto que en 2a.</p>
+<ul>
+<li><strong>Continuar:</strong> stress-dose hydrocortisone; gemcitabine; IV dexamethasone; IV hydrocortisone; doxycycline; vancomycin; Zosyn; albuterol; ipratropium; pantoprazole; heparin; tamsulosin; senna; lorazepam; sodium chloride nasal spray; fluticasone.</li>
+<li><strong>Pausar:</strong> nivolumab; infliximab; tocilizumab; <strong>methylprednisolone</strong>; prednisone; tacrolimus; abatacept.</li>
+<li><strong>Suspender:</strong> budesonide/formoterol; tiotropium; acetaminophen; amlodipine; atorvastatin; <strong>pantoprazole 40 mg PO</strong>; sertraline; ibuprofen; <strong>prednisone 15 mg</strong>.</li>
+</ul>
+<h3>2c. Medicamentos durante la hospitalización establecidos por las extracciones nota por nota del 23 al 28 de diciembre (lecturas primarias)</h3>
+<p>Estos proceden de las propias extracciones de Jonathan de las notas de evolución, farmacia y enfermería, y rigen sobre 2a/2b cuando difieren:</p>
+<ul>
+<li>Zosyn (piperacillin-tazobactam) <strong>4.5 g IV q6h</strong>, desde el 23 de diciembre, continuado hasta el 26 de diciembre y, según la nota de evolución del 27 de diciembre, todavía en curso.</li>
+<li>Solu-Medrol (methylprednisolone): una dosis el 23 de diciembre; methylprednisolone 125 mg una vez, luego 60 mg IV q12h; se consideró una reducción a 60 mg diarios para el 27 de diciembre con una disminución gradual según Abell. Nota de evolución del 27 de diciembre (extracción primaria): «Solu-Medrol 60 mg IV q12h continues».</li>
+<li>Hydrocortisone 50 mg IV q6h (extracción del portal, nota de §1 en el archivo del expediente: «Inpatient stress coverage: hydrocortisone 50 mg IV q6h runs in the Dec 25/26/27 notes»).</li>
+<li>Las inyecciones de hydrocortisone aparecen en la <strong>lista de medicamentos del 24 de diciembre y no después</strong> (archivo del expediente, arco de tratamiento del 23 al 26 de diciembre).</li>
+<li>Azithromycin, iniciado el 25 de diciembre, ciclo del 25 al 27 de diciembre, <strong>terminado</strong> según la nota de evolución del 27 de diciembre.</li>
+<li>Doxycycline: añadido al principio del ingreso, <strong>suspendido el 25 de diciembre</strong> (archivo del expediente). Bactrim también suspendido el 25 de diciembre.</li>
+<li>Infusión de heparin (no fraccionada), iniciada el 26 de diciembre a la 1:20 PM, 1,000 units/hr, sin bolo; enoxaparin 40 mg administrada esa mañana antes de la infusión. Velocidad sin cambios en 1,000 units/hr hasta el 28 de diciembre.</li>
+<li>Bumex (bumetanide): 4 mg diarios el 25 de diciembre; 4 mg dos veces al día el 26 de diciembre; <strong>Bumex IV en pausa el 27 de diciembre</strong>, volumen por reevaluar el 28 de diciembre (nota de evolución del 27 de diciembre).</li>
+<li>Levophed (norepinephrine): iniciado el 23 de diciembre, retirado gradualmente para las 2:00 PM del 23 de diciembre, <strong>sin reinicio en ninguna nota extraída</strong>.</li>
+<li>Sedación el 23 de diciembre: propofol y dexmedetomidine (Precedex), RASS −3, mientras estaba intubado.</li>
+<li>Infusión de Precedex (dexmedetomidine) <strong>iniciada durante la noche del 27 al 28 de diciembre</strong> (nota de enfermería del 28 de diciembre, 8:47 AM, Sharon M. Brooks).</li>
+<li>Melatonin 5 mg qhs escrita en la nota de evolución del 27 de diciembre, con trazodone PRN nombrado como la escalación si melatonin no es útil; ninguna de las dos administraciones está confirmada en las notas leídas (véanse §3 y el Hallazgo F-6).</li>
+<li>Dolor: parche de lidocaine diario; oxycodone 5 mg q4h PRN; Dilaudid (hydromorphone) 1 mg q4h PRN; Tylenol (acetaminophen) suspendido según la nota de evolución del 27 de diciembre. La nota del 27 de diciembre registra que no se usó oxycodone/Dilaudid PRN en las 24 horas anteriores.</li>
+<li>Escala móvil de insulin (en curso desde el ingreso); reposición de potassium y magnesium; pantoprazole; inhaladores de budesonide/formoterol y tiotropium y albuterol/ipratropium PRN en el registro del 23 al 26 de diciembre; alimentación por sonda (Peptamen) del 23 al 24 de diciembre, luego dieta.</li>
+<li>Atorvastatin 80 mg y vibegron <strong>en pausa</strong> durante el ingreso.</li>
+</ul>
+<hr />
+<h2>3. Cronología de cambios — cada inicio, suspensión, pausa y cambio de dosis que el registro documenta</h2>
+<table>
+<thead>
+<tr>
+<th>Fecha</th>
+<th>Cambio</th>
+<th>Documento fuente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jun 2026</td>
+<td>Insuficiencia suprarrenal secundaria diagnosticada mediante la prueba de cosyntropin; comienza la hydrocortisone diaria. Contribuyentes probables según el registro: glucocorticoides prolongados remotos por giant cell arteritis más esteroides inhalados.</td>
+<td><code>reynaldo-health.md</code>, Basics</td>
+</tr>
+<tr>
+<td>Dec 4, 2026</td>
+<td>Hydrocortisone 20 mg tab recetada (Rx 22997234A, Sridhar Archana); reglas endocrinas para días de enfermedad emitidas en la misma fecha: fiebre/enfermedad, dosis triple durante 3 días, luego dosis doble durante 3 días, luego lo normal; caída de la presión arterial o mareo = inyección de rescate y ER; nunca suspender de forma repentina; pulsera de alerta médica entregada.</td>
+<td>Lista del portal (extracción del 28 de diciembre); <code>reynaldo-health.md</code>, reglas para días de enfermedad</td>
+</tr>
+<tr>
+<td>Dec 13, 2026</td>
+<td>Inyección de emergencia de Hydrocortisone Act-O-Vial 100 mg/2 mL recetada (Rx 23053568C, Akunjee Munaza).</td>
+<td>Lista del portal (extracción del 28 de diciembre)</td>
+</tr>
+<tr>
+<td>Dec 14, 2026</td>
+<td>Act-O-Vial <strong>despachado</strong>.</td>
+<td>Lista del portal (extracción del 28 de diciembre)</td>
+</tr>
+<tr>
+<td>Dec 17, 2026</td>
+<td>Régimen en casa confirmado: hydrocortisone 20 mg por la mañana / 10 mg por la tarde.</td>
+<td><code>reynaldo-health.md</code></td>
+</tr>
+<tr>
+<td>Dec 21, 2026</td>
+<td><strong>Metoprolol suspendido</strong> (atención primaria; presión arterial en mejoría con hydrocortisone, precaución por caídas vigente). <strong>Tamsulosin por la noche reiniciado.</strong> Aerosol de solución salina/jarabe para la tos para la tos clara.</td>
+<td><code>reynaldo-health.md</code>, atención primaria del 21 de diciembre</td>
+</tr>
+<tr>
+<td>Dec 23, 2026</td>
+<td>Ingreso. Sedación con propofol + dexmedetomidine. Levophed iniciado y <strong>retirado gradualmente para las 2:00 PM del mismo día, sin reinicio en ninguna nota extraída</strong>. Zosyn y vancomycin iniciados. Dosis de Solu-Medrol administrada; methylprednisolone 125 mg una vez, luego 60 mg IV q12h. Vía arterial colocada (retirada el 24 de diciembre). Alimentación por sonda iniciada.</td>
+<td>Archivo del expediente, arco de tratamiento del 23 al 26 de diciembre; la nota de ingreso del 23 de diciembre (extracción del portal) también enumera dexamethasone e hydrocortisone en el plan de ingreso</td>
+</tr>
+<tr>
+<td>Dec 24, 2026</td>
+<td>Extubado a las 10:38 AM. <strong>Lovenox (enoxaparin) de una sola vez</strong> administrado, con Eliquis planificado para el 25 de diciembre. Las inyecciones de hydrocortisone aparecen en la lista de medicamentos del 24 de diciembre — <strong>y en ninguna lista posterior leída</strong>. Alimentación por sonda en pausa, luego suspendida por dieta de líquidos claros el 25 de diciembre.</td>
+<td>Archivo del expediente</td>
+</tr>
+<tr>
+<td>Dec 25, 2026</td>
+<td><strong>Amiodarone 200 mg daily SUSPENDIDA</strong> — motivo registrado: preocupación por toxicidad pulmonar en ARDS con opacidades en vidrio esmerilado en empeoramiento. <strong>Doxycycline suspendida. Bactrim suspendido. Azithromycin iniciado</strong> (cobertura para neumonía atípica / Legionella). <strong>Bumex 4 mg daily iniciado.</strong> Lovenox administrado de nuevo el 25 de diciembre (en lugar del reinicio planificado de Eliquis). Atorvastatin y vibegron de casa documentados como en pausa.</td>
+<td>Archivo del expediente; <code>reynaldo-health.md</code></td>
+</tr>
+<tr>
+<td>Dec 26, 2026</td>
+<td><strong>Eliquis sigue en pausa</strong> (hemoptysis / esputo con estrías de sangre). Enoxaparin 40 mg por la mañana, luego <strong>infusión de heparin no fraccionada de baja intensidad iniciada a la 1:20 PM: 1,000 units/hr, sin bolo</strong>. Primer anti-Xa extraído ~7:20 PM (resultado 0.28, §5). Bumex aumentado a 4 mg dos veces al día (objetivo neto −1.5 a −2 L; neto del 26 de diciembre −2.5 L). Reducción de Solu-Medrol a 60 mg diarios considerada para el 27 de diciembre, disminución gradual según Abell. Régimen para el dolor: Tylenol y Dilaudid dando paso al parche de lidocaine, oxycodone, Dilaudid (formulación del archivo del expediente). QTc 551 registrado; EKG diarios. La consulta de reumatología emitió sus listas de continuar/pausar/suspender (§2b).</td>
+<td>Archivo del expediente; <code>reynaldo-health.md</code></td>
+</tr>
+<tr>
+<td>Dec 27, 2026</td>
+<td><strong>Ciclo de azithromycin completado (25–27 de diciembre).</strong> <strong>Bumex IV en pausa</strong>, reevaluación del volumen el 28 de diciembre. Lovenox documentado como suspendido; la infusión de heparin continúa a 1,000 units/hr. Anti-Xa 0.41 a las 05:30, la nota de farmacia (Wasang, 6:13 AM) lo califica de terapéutico para el protocolo de baja intensidad, sin cambio de velocidad. <strong>Plan para dormir escrito: melatonin 5 mg qhs; trazodone PRN si no es útil.</strong> Sección de delirium añadida a la nota de evolución (alucinaciones visuales el 26 de diciembre, sospecha de delirium de la ICU; precauciones por delirium). Tylenol suspendido. Dolor: parche de lidocaine + oxycodone 5 mg q4h PRN + Dilaudid 1 mg q4h PRN. Adenda de Abell: el equipo <strong>iniciará el tratamiento de PJP</strong> — el fármaco no se nombra en las notas leídas, y Bactrim (el agente suspendido el 25 de diciembre) es el único fármaco dirigido contra PJP nombrado en cualquier parte de este registro. Lista de medicamentos de la consulta de neumología emitida (§2a).</td>
+<td>Archivo del expediente, nota de evolución del 27 de diciembre, nota de farmacia, consulta de neumología</td>
+</tr>
+<tr>
+<td>Overnight Dec 27–28, 2026</td>
+<td><strong>Infusión de Precedex (dexmedetomidine) iniciada.</strong> Nota de enfermería del 28 de diciembre, 8:47 AM (Brooks): «Patient agitated requested sleep med. He was started on Precedex. Slept well thru the night on BIPAP. VS were stable». No se documenta ninguna administración de melatonin ni de trazodone en las notas leídas antes de que comenzara la infusión.</td>
+<td>Archivo del expediente, nota de enfermería del 28 de diciembre</td>
+</tr>
+<tr>
+<td>Dec 28, 2026</td>
+<td>La infusión de heparin continúa a 1,000 units/hr; anti-Xa 0.45 (extraído ~5:00–6:50 AM), nota de verificación (Brooks, 7:51 AM): «Therapeutic level, no change in rate»; próximo anti-Xa programado para el 29 de diciembre. Nota de nutrición: los laboratorios ahora reflejan AKI; dieta de líquidos completos continuada por la preocupación de una nueva intubación; evaluación de SLP ordenada.</td>
+<td>Archivo del expediente, notas de verificación de heparin y de nutrición del 28 de diciembre</td>
+</tr>
+</tbody>
+</table>
+<p><strong>No documentado en ninguna parte de las fuentes leídas:</strong> una dosis de Eliquis; una fecha de inicio de amiodarone; un nivel de vancomycin; ningún registro de administración (MAR) que confirme qué medicamentos PRN se administraron realmente el 27 y 28 de diciembre; si melatonin fue administrada antes de que se iniciara Precedex.</p>
+<hr />
+<h2>4. Superposiciones y conflictos visibles en los documentos</h2>
+<p>Cada hallazgo es una pregunta sobre la documentación, no una conclusión. La formulación se mantiene en lo que los documentos muestran.</p>
+<p><strong>F-1. El conteo del portal y la transcripción del portal no coinciden, y dos medicamentos conocidos de casa faltan en la transcripción.</strong>
+La página de medicamentos de la extracción del 28 de diciembre indica en su encabezado 31 medicamentos activos; se transcribieron 23 líneas (22 únicos). Eliquis y amiodarone, ambos documentados en el registro familiar/de salud como medicamentos de casa, no aparecen en ninguna de las 23 líneas. O la propia lista ya no los incluye, o la transcripción está incompleta. Hasta que se resuelva, nadie debe tratar la lista transcrita como la lista activa completa.</p>
+<p><strong>F-2. Fexofenadine 180 mg (Rx 12637419) aparece dos veces.</strong>
+El mismo medicamento y número de Rx aparecen en la página 1 y de nuevo en la página 4 de la lista del portal. Aparición duplicada a la vista del registro.</p>
+<p><strong>F-3. Tres esteroides sistémicos aparecen en la misma lista de hospitalización del 27 de diciembre.</strong>
+La lista de la consulta de neumología del 27 de diciembre (§2a) incluye Solu-Medrol 60 mg IV, dexamethasone (enumerada dos veces, una a 10 mg IV q6h) e hydrocortisone 50 mg IV q6h, todo a la vez. Las extracciones de las notas primarias (§2c) establecen por separado que Solu-Medrol 60 mg IV q12h continuaba e hydrocortisone 50 mg IV q6h estaba en curso en las notas del 25 al 27 de diciembre. Si los tres agentes se administraron realmente de forma concurrente el 27 de diciembre, o si la lista de la consulta arrastró agentes que ya no estaban en curso, no puede determinarse a partir de los documentos leídos.</p>
+<p><strong>F-4. Las listas de reumatología del 26 de diciembre son internamente inconsistentes a la vista.</strong>
+- «Hold: methylprednisolone» — mientras Solu-Medrol <strong>es</strong> methylprednisolone, y la nota de evolución del 27 de diciembre (extracción primaria) indica que Solu-Medrol 60 mg IV q12h <strong>continúa</strong>.
+- «Continue: gemcitabine» — gemcitabine nunca fue administrada; su inicio del 29 de diciembre fue cancelado del 23 al 25 de diciembre y sigue sin iniciarse. Una instrucción de «continuar» para un fármaco nunca administrado.
+- «Hold: nivolumab, infliximab, tocilizumab, tacrolimus, abatacept» — ninguno de estos cinco aparece en ninguna otra parte de su registro, ni en la lista ambulatoria ni en ninguna lista de hospitalización leída. La lista se lee como texto de plantilla y no como una reconciliación específica del paciente.
+- Pantoprazole aparece tanto en «continue» como en «stop» (stop especifica la forma de 40 mg PO; continue no especifica una forma; la lista de neumología incluye pantoprazole 40 mg IV q12h).
+- Prednisone aparece tanto en «hold» (sin dosis) como en «stop» (15 mg); no aparece ninguna prednisone en su lista ambulatoria ni en ninguna lista de administración durante la hospitalización leída.
+- «Stop: amlodipine» y «Stop: ibuprofen» — ninguno aparece en la lista ambulatoria transcrita ni en ninguna lista de hospitalización leída.
+- «Stop: sertraline, atorvastatin, budesonide/formoterol, tiotropium» — atorvastatin ya estaba documentada como en pausa; si las entradas de «stop» de reumatología registran pausas durante la hospitalización o suspensiones permanentes no está indicado.</p>
+<p><strong>F-5. La dosis de Zosyn difiere entre documentos.</strong>
+Notas de evolución (extracciones primarias): Zosyn 4.5 g IV q6h desde el 23 hasta el 27 de diciembre. Lista de la consulta de neumología del 27 de diciembre (resumen de la extracción del portal): piperacillin-tazobactam 2.25 g IV q6h. Ambas no pueden ser la dosis administrada en el mismo período. Un documento está equivocado, o la dosis cambió sin una nota de cambio en lo que fue leído.</p>
+<p><strong>F-6. El plan para dormir escrito y la acción nocturna no coinciden sobre el papel.</strong>
+Nota de evolución del 27 de diciembre: melatonin 5 mg qhs, trazodone PRN si no es útil. Nota de enfermería del 28 de diciembre, 8:47 AM: agitación, se solicitó medicación para dormir, <strong>infusión de Precedex iniciada</strong>, durmió bien. Ninguna nota leída documenta que se administrara melatonin, ni que se probara trazodone, antes de la infusión. Si los pasos orales ocurrieron y simplemente no quedaron registrados en las notas extraídas, o si fueron omitidos, es UNKNOWN a partir del registro.</p>
+<p><strong>F-7. La lista de medicamentos de neumología del 27 de diciembre incluye puntos que el registro primario muestra como suspendidos o terminados.</strong>
+- <strong>Norepinephrine</strong> — retirada gradualmente el 23 de diciembre a las 2:00 PM, sin reinicio en ninguna nota extraída; enumerada el 27 de diciembre.
+- <strong>Doxycycline</strong> — suspendida el 25 de diciembre según el registro del expediente; enumerada el 27 de diciembre tanto en la lista de neumología como en la lista de «continue» de reumatología. (La consulta de neumología del 27 de diciembre fue firmada el 27 de diciembre a las 4:48 PM.)
+- <strong>Vancomycin 1 g q12h</strong> — vancomycin no aparece en las listas de medicamentos de las notas de evolución del 24 al 26 de diciembre (archivo del expediente); reaparece en las listas de consulta del 27 de diciembre. Ningún nivel de vancomycin aparece en ningún laboratorio leído.
+- <strong>Azithromycin</strong> — el antibiótico que el registro primario muestra realmente en curso del 25 al 27 de diciembre — no aparece en <strong>ninguna</strong> de las dos listas de consulta del 27 de diciembre.
+El patrón es coherente con una lista arrastrada hacia adelante y no con una reconciliada; qué puntos estaban realmente en infusión el 27 de diciembre es una pregunta para el equipo, no un hallazgo.</p>
+<p><strong>F-8. Dos formas de heparin aparecen en la misma lista del 27 de diciembre.</strong>
+La lista de neumología incluye heparin 5,000 units SQ junto con la documentada infusión de heparin de baja intensidad a 1,000 units/hr (notas de farmacia y verificación del 26 al 28 de diciembre). Si la entrada SQ es una orden de profilaxis obsoleta, un duplicado, o si se administró realmente además de la infusión, no está indicado en los documentos leídos.</p>
+<p><strong>F-9. Atorvastatin: un despacho ambulatorio abierto y una pausa durante la hospitalización coexisten.</strong>
+Portal: atorvastatin 80 mg, «fill in progress, expected Feb 10, 2027». Registro de hospitalización: atorvastatin en pausa desde el 25 de diciembre; reumatología la enumera en «stop». Si el despacho de febrero es una reposición rutinaria que llegará mientras el fármaco está en pausa, y quién es el responsable de cancelarlo o pausarlo, no está abordado en el registro.</p>
+<p><strong>F-10. Hydrocortisone aparece en tres formas en todo el registro, y la forma durante la hospitalización cambia a mitad del ingreso sin un puente indicado.</strong>
+En casa: 20 mg oral por la mañana / 10 mg oral por la tarde (punto 1 del portal; confirmado el 17 de diciembre). Emergencia: Act-O-Vial 100 mg IM PRN (punto 2 del portal; recetado el 13 de diciembre, despachado el 14 de diciembre). Durante la hospitalización: las inyecciones de hydrocortisone <strong>aparecen en la lista de medicamentos del 24 de diciembre y no después</strong>; hydrocortisone 50 mg IV q6h está en curso en las notas del 25 al 27 de diciembre junto con Solu-Medrol. La pregunta de Jonathan del 23 de diciembre —si la cobertura de hydrocortisone en dosis de estrés para su dependencia de esteroides estaba en marcha— no tiene <strong>ninguna respuesta registrada</strong> en el expediente (<code>reynaldo-health.md</code>, preguntas abiertas). Los documentos muestran una cobertura de esteroides en curso; no muestran a nadie documentando que la pregunta sobre la cobertura suprarrenal fue planteada y respondida, ni qué agente está desempeñando el papel de cobertura suprarrenal mientras methylprednisolone e hydrocortisone están ambos en curso.</p>
+<p><strong>F-11. QTc 551 está registrado el 26 de diciembre mientras dos hechos relevantes para el QT constan en notas distintas.</strong>
+QTc 551 con EKG diarios está registrado el 26 de diciembre (archivo del expediente). Amiodarone fue suspendida el 25 de diciembre (su efecto persiste después de suspenderla — indicado aquí solo como el motivo por el que la pregunta importa, no como una afirmación). Azithromycin se administró del 25 al 27 de diciembre. Las notas leídas no contienen un solo documento que reúna en un mismo lugar el valor del QTc, la suspensión de amiodarone y el ciclo de azithromycin. Si el farmacéutico revisó la combinación no está documentado en lo que fue leído.</p>
+<p><strong>F-12. El tratamiento de PJP fue anunciado el 27 de diciembre sin nombrar un fármaco.</strong>
+Adenda de Abell del 27 de diciembre: «will start PJP treatment». Bactrim fue suspendido el 25 de diciembre. La consulta de neumología recomienda considerar la <strong>profilaxis</strong> de PJP dado el probable ciclo largo de esteroides. Tratamiento y profilaxis son intenciones distintas, y ningún fármaco, dosis ni inicio se nombra en las notas leídas para ninguno de los dos. Fungitell dio negativo el 28 de diciembre (&lt;31, final); la patología final del BAL sigue pendiente.</p>
+<hr />
+<h2>5. Preguntas de seguimiento que el registro plantea</h2>
+<p><strong>Anti-Xa y el protocolo de heparin de baja intensidad.</strong>
+- Valores en el registro: <strong>0.28</strong> (26 de diciembre, recogido a las 7:35 PM, la primera medición después del inicio de la infusión a la 1:20 PM; ordenado por Mikita), <strong>0.41</strong> (27 de diciembre, 05:30), <strong>0.45</strong> (28 de diciembre, extraído ~5:00–6:50 AM). La velocidad de la infusión nunca cambió: 1,000 units/hr en todo momento.
+- Un rango objetivo de <strong>0.2 a 0.5</strong> aparece una vez en el registro, en la documentación del inicio de la infusión del 26 de diciembre (archivo del expediente). La nota de farmacia del 27 de diciembre (Wasang) y la nota de verificación del 28 de diciembre (Brooks) dicen ambas «therapeutic… for the low-intensity protocol» <strong>sin repetir el rango numérico</strong>.
+- La extracción de laboratorios del 26 de diciembre indica con claridad: si 0.28 estaba dentro del objetivo del protocolo «is not stated in anything read». Ninguna nota leída documenta una respuesta al valor de 0.28 (la velocidad simplemente continuó).
+- Valores de apoyo en el registro: aPTT 83.8 (27 de diciembre) y 101.7 (28 de diciembre) durante la infusión; PT 16.7 / INR 1.4 en ambos días; plaquetas 613 (27 de diciembre) en aumento a 636 (28 de diciembre); hemoglobina 10.1 (27 de diciembre) a 10.6 (28 de diciembre). El esputo con estrías de sangre continuó el 26 de diciembre, y el archivo del expediente señala vigilar la pérdida de sangre y el empeoramiento de la hemoptysis durante la infusión.
+- Las preguntas están en P-5 y P-6 más abajo.</p>
+<p><strong>Intervalo QT.</strong> QTc 551 registrado el 26 de diciembre; EKG diarios ordenados. Ningún valor de QTc posterior aparece en las notas leídas después del 26 de diciembre, y el ciclo de azithromycin se administró hasta el 27 de diciembre. Pregunta en P-7.</p>
+<p><strong>Vancomycin.</strong> Presente al ingreso, ausente de las listas del 24 al 26 de diciembre, presente de nuevo (1 g q12h) en la lista de neumología del 27 de diciembre. Ningún nivel de vancomycin aparece en ningún resultado de laboratorio leído entre el 22 y el 28 de diciembre. Pregunta en P-8.</p>
+<p><strong>Glucosa.</strong> La escala móvil de insulin está en curso en todo momento. Valores en el registro: punciones en el dedo 178 (28 de diciembre, 12:54 AM), 133 y 139 (27 de diciembre), 131 (27 de diciembre, 4:39 PM); glucosa en suero 185 (28 de diciembre), 175 (27 de diciembre), 228 (conjunto de la tarde del 26 de diciembre). El archivo del expediente registra como un punto abierto desde el 24 de diciembre: <strong>el rango de azúcar en sangre que el equipo busca mantener nunca ha sido indicado</strong>. Pregunta en P-9.</p>
+<p><strong>Función renal frente a la lista de fármacos.</strong> Trayectoria de la creatinina: 1.04 (ingreso) → 1.13 (26 de diciembre) → 1.26 (27 de diciembre) → 1.25 (28 de diciembre) → 1.48 (noche del 28 de diciembre) → 1.37 (29 de diciembre); BUN 36 → 40 (noche del 28 de diciembre) → 37 (29 de diciembre); la nota de nutrición del 28 de diciembre indica que los laboratorios son «reflective of AKI». El registro leído no contiene ningún documento que reconcilie la lista actual de medicamentos frente a la tendencia renal. Pregunta en P-10.</p>
+<p><strong>Enzimas hepáticas.</strong> AST/ALT: 609/370 (25 de diciembre) → 204/263 (27 de diciembre) → 161/261 (28 de diciembre), revisadas a diario según el expediente. Ningún documento leído atribuye el pico ni la tendencia a la baja a ningún medicamento, ni excluye ninguno. Pregunta en P-11.</p>
+<hr />
+<h2>6. Recetado frente a despachado frente a confirmado como tomado</h2>
+<table>
+<thead>
+<tr>
+<th>Medicamento / punto</th>
+<th>Recetado</th>
+<th>Despachado / dispensado</th>
+<th>Confirmado como tomado / administrado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hydrocortisone 20 mg oral (casa)</td>
+<td>Sí — 4 de diciembre de 2026, Rx 22997234A</td>
+<td>Sí — último despacho el 4 de diciembre de 2026</td>
+<td>Sí en casa — régimen confirmado el 17 de diciembre de 2026 (20 mg AM / 10 mg PM). Durante la hospitalización: sustituido por terapia IV; véase F-10.</td>
+</tr>
+<tr>
+<td>Hydrocortisone Act-O-Vial 100 mg IM (emergencia)</td>
+<td>Sí — 13 de diciembre de 2026, Rx 23053568C</td>
+<td>Sí — despachado el 14 de diciembre de 2026</td>
+<td>Nunca administrado en ningún registro leído. <strong>Capacitación de la familia sobre cuándo y cómo usarlo: UNKNOWN</strong> — el registro del 14 de diciembre califica el kit/la capacitación como no confirmados; la extracción del 28 de diciembre confirma solo el despacho.</td>
+</tr>
+<tr>
+<td>Eliquis (casa)</td>
+<td>Según el registro familiar/de salud, sí; <strong>no está en la lista del portal transcrita (F-1)</strong></td>
+<td>UNKNOWN</td>
+<td>Tomado en casa según el registro; en pausa durante la hospitalización del 24 al 26 de diciembre; dosis UNKNOWN</td>
+</tr>
+<tr>
+<td>Amiodarone 200 mg daily (casa)</td>
+<td>Según el registro del expediente, sí; <strong>no está en la lista del portal transcrita (F-1)</strong></td>
+<td>UNKNOWN</td>
+<td>Tomado en casa según el registro; suspendido el 25 de diciembre de 2026</td>
+</tr>
+<tr>
+<td>Metoprolol</td>
+<td>Suspendido el 21 de diciembre de 2026 (documentado)</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Atorvastatin 80 mg</td>
+<td>Sí — punto 21 del portal</td>
+<td><strong>Despacho en curso, previsto para el 10 de febrero de 2027</strong></td>
+<td>En pausa durante la hospitalización desde el 25 de diciembre (F-9)</td>
+</tr>
+<tr>
+<td>Restantes 19 puntos ambulatorios transcritos</td>
+<td>Sí — lista del portal</td>
+<td>Conteos de reposiciones mostrados; fechas del último despacho no transcritas para la mayoría</td>
+<td>UNKNOWN para cada uno — la lista del portal por sí sola no confirma que se estén tomando</td>
+</tr>
+<tr>
+<td>Zosyn 4.5 g q6h (hospitalización)</td>
+<td>Sí — 23 de diciembre</td>
+<td>—</td>
+<td>Administrado según las notas de evolución del 23 al 27 de diciembre (pero véase el conflicto de 2.25 g, F-5)</td>
+</tr>
+<tr>
+<td>Solu-Medrol 60 mg IV q12h (hospitalización)</td>
+<td>Sí — 23 de diciembre</td>
+<td>—</td>
+<td>Administrado según las notas de evolución del 23 al 27 de diciembre</td>
+</tr>
+<tr>
+<td>Hydrocortisone 50 mg IV q6h (hospitalización)</td>
+<td>Sí — según las notas del 25 al 27 de diciembre</td>
+<td>—</td>
+<td>Administrado según esas notas; inyecciones solo en la lista del 24 de diciembre (F-10)</td>
+</tr>
+<tr>
+<td>Infusión de heparin 1,000 u/hr (hospitalización)</td>
+<td>Sí — 26 de diciembre, 1:20 PM</td>
+<td>—</td>
+<td>En curso según las notas de verificación de farmacia y enfermería del 26 al 28 de diciembre, velocidad nunca cambiada</td>
+</tr>
+<tr>
+<td>Melatonin 5 mg qhs / trazodone PRN</td>
+<td>Escrito el 27 de diciembre</td>
+<td>—</td>
+<td><strong>UNKNOWN — ninguna administración documentada en las notas leídas antes de que se iniciara Precedex (F-6)</strong></td>
+</tr>
+<tr>
+<td>Infusión de Precedex (hospitalización)</td>
+<td>Iniciada durante la noche del 27 al 28 de diciembre según la nota de enfermería</td>
+<td>—</td>
+<td>Administrada — nota de enfermería del 28 de diciembre, 8:47 AM</td>
+</tr>
+<tr>
+<td>Oxycodone / Dilaudid PRN</td>
+<td>Ordenados el 27 de diciembre (y en formas anteriores el 26 de diciembre)</td>
+<td>—</td>
+<td>Nota del 27 de diciembre: ninguno usado en las 24 horas anteriores. Uso el 28 de diciembre: UNKNOWN</td>
+</tr>
+<tr>
+<td>Vancomycin (hospitalización)</td>
+<td>Sí — 23 de diciembre; de nuevo en la lista de consulta del 27 de diciembre</td>
+<td>—</td>
+<td>23 de diciembre administrado según el registro; estado del 24 al 26 de diciembre y cualquier administración el 27 de diciembre: UNKNOWN (F-7)</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>7. Preguntas priorizadas para el farmacéutico del VA y el equipo tratante</h2>
+<p>Cada pregunta está vinculada al documento con fecha que la plantea. Son preguntas para hacer, no recomendaciones.</p>
+<h3>Para el farmacéutico del VA</h3>
+<p><strong>P-1. (Lista de medicamentos del portal del 28 de diciembre)</strong> «El portal muestra 31 medicamentos activos, pero la lista que podemos leer muestra 22 medicamentos únicos, con fexofenadine 180 mg, Rx 12637419, impresa dos veces. ¿Puede imprimir para nosotros la lista activa completa y reconciliada, confirmar si el duplicado de fexofenadine es un error de visualización o una orden duplicada, y confirmar que la lista es la que el equipo de hospitalización está utilizando?» <em>(F-1, F-2)</em></p>
+<p><strong>P-2. (Registro familiar/de salud frente a la lista del portal del 28 de diciembre)</strong> «Eliquis y amiodarone eran sus medicamentos de casa, y ninguno de los dos aparece en la lista activa que extrajimos el 28 de diciembre. ¿Constan como en pausa, suspendidos o activos en el registro de farmacia, y en qué fechas cambió por última vez el estado de cada uno?» <em>(F-1)</em></p>
+<p><strong>P-3. (Lista de la consulta de neumología del 27 de diciembre; nota de evolución del 27 de diciembre)</strong> «La consulta de neumología del 27 de diciembre enumera Solu-Medrol 60 mg IV, dexamethasone dos veces (una a 10 mg IV cada 6 horas) e hydrocortisone 50 mg IV cada 6 horas. Las notas de evolución muestran Solu-Medrol 60 mg IV cada 12 horas e hydrocortisone 50 mg IV cada 6 horas en curso. ¿Qué esteroides sistémicos se administraron realmente el 27 de diciembre, en qué dosis, y puede corregirse la lista de la consulta para que coincida con el registro de administración de medicamentos?» <em>(F-3)</em></p>
+<p><strong>P-4. (Consulta de reumatología del 26 de diciembre)</strong> «La nota de reumatología dice pausar methylprednisolone mientras Solu-Medrol, que es methylprednisolone, continuaba; dice continuar gemcitabine, que él nunca ha recibido; y enumera pausas para nivolumab, infliximab, tocilizumab, tacrolimus y abatacept, que no aparecen en ninguna parte de su registro. ¿Pueden farmacia y reumatología revisar esa nota juntos y emitir una versión corregida y específica para el paciente, dado que esta nota viajará con sus registros a Johns Hopkins?» <em>(F-4)</em></p>
+<p><strong>P-5. (Nota de inicio de heparin del 26 de diciembre; resultados de anti-Xa del 26 al 28 de diciembre)</strong> «La nota del 26 de diciembre indica el objetivo del protocolo de heparin de baja intensidad como anti-Xa de 0.2 a 0.5. Las notas de farmacia del 27 y 28 de diciembre dicen “therapeutic” sin repetir el rango. ¿Puede confirmar el rango objetivo escrito del protocolo, y confirmar por escrito que el primer resultado, 0.28 el 26 de diciembre a las 7:35 PM, estuvo dentro de él?» <em>(§5)</em></p>
+<p><strong>P-6. (Notas de verificación de heparin del 26 al 28 de diciembre)</strong> «La infusión ha estado a 1,000 units per hour sin cambio de velocidad con resultados de 0.28, 0.41 y 0.45, mientras su aPTT subió de 83.8 a 101.7 y él ha tenido esputo con estrías de sangre. ¿Puede explicarnos qué resultado activaría un cambio de velocidad o una llamada a la familia, y confirmar que el próximo anti-Xa, programado para el 29 de diciembre, está programado?» <em>(§5)</em></p>
+<p><strong>P-7. (Expediente del 26 de diciembre: QTc 551; suspensión de amiodarone del 25 de diciembre; ciclo de azithromycin del 25 al 27 de diciembre)</strong> «Su QTc fue registrado en 551 el 26 de diciembre, amiodarone fue suspendida el 25 de diciembre y azithromycin se administró del 25 al 27 de diciembre. Preguntar al farmacéutico si la lista completa actual de medicamentos ha sido revisada en busca de combinaciones que prolonguen el QT, y cuál es el QTc más reciente, dado que ningún valor posterior al 26 de diciembre aparece en las notas que tenemos.» <em>(F-11)</em></p>
+<p><strong>P-8. (Entradas de vancomycin del 23 al 27 de diciembre)</strong> «Vancomycin se inició el 23 de diciembre, no aparece en las listas de medicamentos del 24 al 26 de diciembre, y aparece de nuevo a 1 g cada 12 horas en la lista de neumología del 27 de diciembre. ¿Estaba en curso el 27 de diciembre, y se ha extraído un nivel de vancomycin en algún momento? Ningún nivel aparece en los laboratorios que tenemos.» <em>(F-7)</em></p>
+<p><strong>P-9. (Valores de glucosa del 24 al 28 de diciembre; escala móvil de insulin)</strong> «¿Qué rango de azúcar en sangre está buscando mantener el equipo con la escala móvil? Sus punciones en el dedo han estado entre 131 y 178 y su glucosa en suero entre 175 y 228 entre el 26 y el 28 de diciembre, y el rango objetivo no ha sido indicado en ninguna nota que tengamos desde el 24 de diciembre.» <em>(§5)</em></p>
+<p><strong>P-10. (Nota de nutrición del 28 de diciembre: AKI; creatinina 1.04 → 1.48 → 1.37)</strong> «La nota del 28 de diciembre describe sus laboratorios como reflejo de AKI, y la creatinina subió de 1.04 al ingreso a 1.48 en la noche del 28 de diciembre, bajando a 1.37 el 29 de diciembre. Preguntar al farmacéutico si la lista actual de medicamentos ha tenido una revisión de dosis renal frente a las cifras renales del 28 de diciembre, y qué medicamentos de la lista se eliminan por vía renal.» <em>(§5)</em></p>
+<p><strong>P-11. (Enzimas hepáticas del 25 al 28 de diciembre)</strong> «Su AST y ALT fueron 609 y 370 el 25 de diciembre y han bajado a 161 y 261 hoy. Preguntar al farmacéutico si algún medicamento de su lista actual o reciente está documentado como un posible contribuyente, y si esa revisión está escrita en alguna parte del expediente.» <em>(§5)</em></p>
+<p><strong>P-12. (Punto 21 del portal: despacho de atorvastatin en curso)</strong> «Atorvastatin muestra un despacho en curso, previsto para el 10 de febrero de 2027, mientras el registro de hospitalización la tiene en pausa desde el 25 de diciembre y reumatología la enumeró en suspender. ¿Quién es el responsable de pausar o cancelar ese despacho, y se detendrá el envío de febrero si la pausa sigue vigente?» <em>(F-9)</em></p>
+<p><strong>P-13. (Lista de neumología del 27 de diciembre: heparin 5,000 units SQ)</strong> «La lista del 27 de diciembre muestra heparin 5,000 units subcutaneous junto con la infusión de heparin a 1,000 units per hour. ¿Sigue activa la orden subcutánea, se administró alguna dosis mientras la infusión estaba en curso, y puede cerrarse una de las dos entradas en la lista?» <em>(F-8)</em></p>
+<h3>Para el equipo tratante</h3>
+<p><strong>T-1. (Nota de evolución del 27 de diciembre frente a nota de enfermería del 28 de diciembre)</strong> «La nota del 27 de diciembre escribe el plan para dormir como melatonin 5 mg por la noche, luego trazodone si es necesario. La nota de enfermería del 28 de diciembre dice que él estaba agitado, pidió medicación para dormir y se le inició Precedex. ¿Se administraron primero melatonin y trazodone? Si se administraron, ¿puede registrarse eso en el expediente; si no se administraron, puede registrarse el motivo, dado que el plan escrito y la acción nocturna no coinciden sobre el papel?» <em>(F-6)</em></p>
+<p><strong>T-2. (Pregunta del 23 de diciembre, todavía sin respuesta sobre el papel)</strong> «El 23 de diciembre la familia preguntó si la cobertura en dosis de estrés para su dependencia de esteroides estaba en marcha. Los esteroides están claramente en curso, pero ninguna nota responde la pregunta directamente. ¿Qué medicamento está cubriendo ahora su función suprarrenal, hydrocortisone, methylprednisolone o ambos, y puede indicarse eso en la nota de hoy, incluido cuál es el plan de cobertura para el día en que él comience eventualmente la quimioterapia?» <em>(F-10; <code>reynaldo-health.md</code> registra la misma pregunta sobre el día de la quimioterapia como abierta con oncología/endocrinología.)</em></p>
+<p><strong>T-3. (Lista de medicamentos del 24 de diciembre frente a notas del 25 al 27 de diciembre)</strong> «Las inyecciones de hydrocortisone aparecen en la lista de medicamentos del 24 de diciembre y en ninguna lista posterior, mientras hydrocortisone 50 mg IV cada 6 horas aparece desde el 25 de diciembre. ¿Fue eso un cambio deliberado, y es la entrada del 24 de diciembre el puente de oral a IV para su hydrocortisone de casa?» <em>(F-10)</em></p>
+<p><strong>T-4. (Notas de evolución frente a consulta de neumología del 27 de diciembre)</strong> «Las notas de evolución incluyen Zosyn a 4.5 g cada 6 horas desde el 23 de diciembre en adelante; la consulta de neumología del 27 de diciembre enumera piperacillin-tazobactam 2.25 g cada 6 horas. ¿Qué dosis se administró, y puede corregirse el documento incorrecto antes de que los registros vayan a Johns Hopkins?» <em>(F-5)</em></p>
+<p><strong>T-5. (Lista de neumología del 27 de diciembre frente a registro del 23 al 26 de diciembre)</strong> «La lista de medicamentos de neumología del 27 de diciembre incluye norepinephrine, que fue retirada gradualmente el 23 de diciembre, y doxycycline, que fue suspendida el 25 de diciembre, y no incluye azithromycin, que se administró del 25 al 27 de diciembre. ¿Puede reconciliarse la lista de la consulta cotejándola con el registro de administración para que el paquete para Hopkins no incluya medicamentos que él no está recibiendo?» <em>(F-7)</em></p>
+<p><strong>T-6. (Adenda de Abell del 27 de diciembre; suspensión de Bactrim del 25 de diciembre; consulta de neumología del 27 de diciembre)</strong> «La adenda del 27 de diciembre dice que el equipo iniciará el tratamiento de PJP, y la consulta de neumología dice considerar la profilaxis de PJP. ¿Qué se pretende, tratamiento o profilaxis, con qué fármaco, y ya comenzó? Bactrim fue suspendido el 25 de diciembre y ningún fármaco contra PJP se nombra en las notas desde entonces.» <em>(F-12)</em></p>
+<p><strong>T-7. (Nota de evolución del 27 de diciembre: sección de delirium; listas de consulta del 27 de diciembre: lorazepam)</strong> «Las precauciones por delirium fueron registradas el 27 de diciembre después de los episodios de alucinaciones. Lorazepam aparece en ambas listas de medicamentos de consulta del 27 de diciembre. ¿Está lorazepam actualmente ordenado o administrándose, y cómo encaja con las precauciones por delirium de la nota del mismo día? Preguntamos cómo encajan los dos documentos, no pedimos un cambio.» <em>(Archivo del expediente, nota y listas de consulta del 27 de diciembre)</em></p>
+<p><strong>T-8. (Act-O-Vial del 13–14 de diciembre; reglas endocrinas del 4 de diciembre)</strong> «La inyección de emergencia de hydrocortisone fue recetada el 13 de diciembre y despachada el 14 de diciembre. Antes del alta, ¿quién confirma que el vial está en casa, que Venus y la familia saben cuándo y cómo usarlo, y que las reglas para días de enfermedad del 4 de diciembre, incluido el cambio de dosis en torno a procedimientos y al alta, están escritas en las instrucciones del alta?» <em>(§6; reglas para días de enfermedad de <code>reynaldo-health.md</code>: «Around procedures/discharges, ask the dose change».)</em></p>
+<p><strong>T-9. (Suspensión de amiodarone del 25 de diciembre)</strong> «Amiodarone fue suspendida el 25 de diciembre por preocupación sobre toxicidad pulmonar, y la consulta de neumología la enumera como “hold amio”. ¿Es la suspensión permanente o una pausa, quién es el responsable de la decisión si su ritmo vuelve a ser un problema, y forma parte el Watchman de cómo el equipo está pensando su cobertura de la fibrilación auricular mientras Eliquis también está en pausa?» <em>(Archivo del expediente; <code>reynaldo-health.md</code>: el Watchman es su único implante; ablación aplazada.)</em></p>
+<p><strong>T-10. (Secuencia de anticoagulación del 26 al 28 de diciembre)</strong> «Desde el 24 de diciembre él ha recibido un Lovenox de una sola vez, Lovenox de nuevo el 25 de diciembre, una dosis de enoxaparin la mañana del 26 de diciembre, y la infusión de heparin desde entonces. ¿Puede el equipo indicar, en una sola nota, el plan actual de anticoagulación y qué tiene que cambiar, por ejemplo que se resuelva el esputo con estrías de sangre, antes de que se reinicie Eliquis o se detenga la infusión?» <em>(§3)</em></p>
+<hr />
+<h2>8. Lo que este informe no establece</h2>
+<ul>
+<li>No establece que ningún medicamento haya sido administrado por error. Cada conflicto anterior es un conflicto <strong>entre documentos</strong>, resoluble cotejándolo con el registro de administración de medicamentos, que no formó parte de las fuentes leídas.</li>
+<li>No establece la lista ambulatoria activa completa (F-1), la dosis de Eliquis, la fecha de inicio de amiodarone, ni ninguna administración de melatonin, trazodone o vancomycin el 27 de diciembre.</li>
+<li>Las listas de neumología del 27 de diciembre y de reumatología del 26 de diciembre descansan en los resúmenes de la extracción del portal del 28 de diciembre, que la propia extracción señala como en conflicto con las lecturas primarias en algunos puntos. Los Hallazgos F-3, F-4, F-7 y F-8 deben volverse a verificar cotejándolos con el texto completo de las consultas cuando el registro de Blue Button esté en mano.</li>
+<li>Ninguna interacción entre dos medicamentos cualesquiera se afirma en ninguna parte de este informe. La revisión de interacciones se solicita al farmacéutico del VA en P-7, P-10 y P-11, donde corresponde.</li>
+</ul>
+<p><em>Fin de la revisión de medicamentos. Las secciones complementarias de la investigación están en la misma carpeta <code>investigation/</code>.</em></p>
+<hr /></div></div><div class="prevnext"><a href="ch-e.html">← <span class="en">E. Laboratory Trend Report</span><span class="es">E. Informe de tendencias de laboratorio</span></a><a href="ch-g.html"><span class="en">G. Independent Second-Opinion Assessment — Question Set</span><span class="es">G. Evaluación independiente de segunda opinión — Conjunto de preguntas</span> →</a></div><footer><span class="en">Team NANDO · Updated by the family as new details land · Last updated</span><span class="es">Team NANDO · Actualizado por la familia cuando llegan detalles nuevos · Última actualización</span>: Dec 30, 2026, 3:23 PM ET</footer></main></div><script>(function(){try{if(localStorage.getItem("tn-theme")==="dark"){document.documentElement.setAttribute("data-theme","dark")}}catch(e){}var tb=document.getElementById("themebtn");if(tb){tb.addEventListener("click",function(){var d=document.documentElement.getAttribute("data-theme")==="dark";if(d){document.documentElement.removeAttribute("data-theme");try{localStorage.setItem("tn-theme","light")}catch(e){}}else{document.documentElement.setAttribute("data-theme","dark");try{localStorage.setItem("tn-theme","dark")}catch(e){}}});}var lb=document.getElementById("langbtn");window.toggleLang=function(){var b=document.body;var es=b.classList.contains("lang-en");b.classList.toggle("lang-en",!es);b.classList.toggle("lang-es",es);try{localStorage.setItem("tn-lang",es?"es":"en")}catch(e){}};try{if(localStorage.getItem("tn-lang")==="es"){document.body.classList.remove("lang-en");document.body.classList.add("lang-es")}}catch(e){}document.querySelectorAll(".day").forEach(function(el){var r=new Date(el.getAttribute("data-raised")+"T12:00:00");var t=new Date();var d=Math.max(Math.floor((t-r)/86400000),0);if(d>=5){el.classList.add("hot")}el.querySelector(".den").textContent="Day "+d;el.querySelector(".des").textContent="D\u00eda "+d;});var nb=document.getElementById("tn-notify");if(nb){nb.addEventListener("click",function(){window.OneSignalDeferred.push(async function(OneSignal){try{await OneSignal.Notifications.requestPermission();}catch(e){}});});}document.querySelectorAll(".fchips button").forEach(function(b){b.addEventListener("click",function(){document.querySelectorAll(".fchips button").forEach(function(x){x.classList.remove("on")});b.classList.add("on");var f=b.getAttribute("data-f");document.querySelectorAll("[data-aud]").forEach(function(el){el.style.display=(f==="all"||el.getAttribute("data-aud")===f)?"":"none"});document.querySelectorAll("[data-grp]").forEach(function(sec){if(f==="all"){sec.style.display="";return}var any=false;sec.querySelectorAll("[data-aud]").forEach(function(r){if(r.style.display!=="none"){any=true}});sec.style.display=any?"":"none";});});});var sb=document.getElementById("chapsearch");if(sb){sb.addEventListener("input",function(){var q=sb.value.toLowerCase();document.querySelectorAll(".chrow").forEach(function(r){r.style.display=r.textContent.toLowerCase().indexOf(q)>-1?"":"none"});});}var pg=document.getElementById("progress");if(pg){window.addEventListener("scroll",function(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;pg.style.width=(max>0?(h.scrollTop/max)*100:0)+"%"});}document.querySelectorAll("[data-href]").forEach(function(el){el.addEventListener("click",function(e){if(e.target.closest("a,button")){return}window.location.href=el.getAttribute("data-href");});});var tnd=null;try{tnd=JSON.parse(document.getElementById("tn-stamps").textContent)}catch(e){}if(tnd){var seen=null;try{seen=JSON.parse(localStorage.getItem("tn-seen-v1")||"null")}catch(e){}if(!seen){seen=tnd;try{localStorage.setItem("tn-seen-v1",JSON.stringify(seen))}catch(e){}}var secs=["updates","todo","teamq","dates","secondlook","today","status","file"];var counts={};var total=0;secs.forEach(function(s){var cur=tnd[s],sn=seen[s],n=0;if(cur&&sn){if(cur.list){cur.list.forEach(function(h){if(sn.list.indexOf(h)<0){n++}})}else if(cur.map){for(var k in cur.map){if(sn.map[k]!==cur.map[k]){n++}}}else if(cur.hash){n=(sn.hash!==cur.hash)?1:0}}counts[s]=n;total+=n;});var curSec=document.body.getAttribute("data-sec");if(curSec&&tnd[curSec]){seen[curSec]=tnd[curSec];try{localStorage.setItem("tn-seen-v1",JSON.stringify(seen))}catch(e){} if(counts[curSec]){total-=counts[curSec];counts[curSec]=0}}counts.home=total;document.querySelectorAll("[data-bdg]").forEach(function(el){var n=counts[el.getAttribute("data-bdg")]||0;if(n>0){el.textContent=(n>99?"99+":""+n);el.hidden=false}else{el.hidden=true}});}})();</script></body></html>
